@@ -19,8 +19,10 @@ An AI agent skill + zero-dependency Python pixel-art toolkit for drawing authent
 | :---: | :---: | :---: |
 | ![Void Flamberge Preview](examples/previews/void_flamberge_preview.png) | ![Tome of Embers Preview](examples/previews/tome_of_embers_preview.png) | ![Brass Gearbox Preview](examples/previews/create_brass_gearbox_preview.png) |
 
-### 8-Frame Animated Block Strip (`16×128` + `.png.mcmeta`)
-![Arcane Flux Core 8-Frame Animation Preview](examples/previews/arcane_flux_core_anim_preview.png)
+### 8-Frame Animated Block (`16×128` + `.png.mcmeta`)
+| Live Animation (8× nearest) | 8-Frame Strip Preview |
+| :---: | :---: |
+| ![Arcane Flux Core Live Animation](examples/previews/arcane_flux_core_anim.gif) | ![Arcane Flux Core 8-Frame Animation Preview](examples/previews/arcane_flux_core_anim_preview.png) |
 
 ## What's Inside
 
