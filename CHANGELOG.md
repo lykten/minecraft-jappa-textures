@@ -1,5 +1,9 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v3.0.0 (2026-12-15)
+- **Deep Craft Nuances Study (+441 fresh unseen assets; cumulative ~3,590+ visually studied textures & 408 12×–16× pixel-grid masters):** Visually studied 391 fresh textures across weapons/tools, armor/relics, food/potions/tech, and blocks (`N01`–`N04`), plus 50 new 12× masters with full sorted HSV color-ramp bars (`NA01`–`NA06`, `NA08`).
+- **New Reference (`references/craft-nuances-ramps-and-selout.md`):** Codified Color Ramp Rhythm & S-Curve Saturation (specular jump vs matte cap at `V=67–85%`), Diagonal Blade AA & `4–5 : 9–11` handle-to-head proportions, Selective Colored Outlines (`Sel-Out` + pale sky-blue glass rims), and Multi-Material `1 px` contact seams.
+
 ## v2.9.1 (2026-12-15)
 - **User Calibration on `MCR` Spectrum (`references/statistical-correlations-40k.md`):** Reframed `MCR` (`local_contrast / global_contrast`) from a naive "Good vs Bad" filter into a **3-tier Surface-Type & Detail-Frequency Spectrum**: `0.07–0.13` (Clean Sci-Fi like `AE2` & soft-draped two-zone materials like `phantom_sail`), `0.16–0.28` (standard living JAPPA+), and `0.35–0.48` (ornate mosaics, carved patterns, glowing fractures, woven lattices like `azulejo`, `cincinnasite`, `blue_crying`, `blaze_block`).
 
