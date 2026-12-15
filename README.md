@@ -17,7 +17,13 @@ An AI agent skill + zero-dependency Python pixel-art toolkit for drawing authent
 
 ## What's Inside
 
-- [`SKILL.md`](SKILL.md) — Core 12 Jappa rules (hue-shifted palettes, top-left directional lighting, cluster shading, selective outlines, size-by-detail-need footprint rule, anti-pixel-bleed on cube folds, and mandatory visual critique loop).
+- [`SKILL.md`](SKILL.md) — Compact v2.1 Progressive Disclosure router + core JAPPA+ pixel-craft laws, empirical rules, and mandatory visual critique loop.
+- [`references/category-anatomy-500.md`](references/category-anatomy-500.md) — Category-by-category silhouette, outline, perspective, and shading recipes distilled from visual study of **500 modded textures** + **16 pixel-by-pixel 12× masters**.
+- [`references/pixel-craft-laws.md`](references/pixel-craft-laws.md) — Concrete anti-programmer-art craft laws (Anti-CSS-Box casings, Angular Crystal Planes, Anti-Copy-Paste Masonry, Modernization recipe).
+- [`references/empirical-rules.md`](references/empirical-rules.md) — Validated H1–H6 quantitative rules from **53,237 indexed mod textures** (independently checked on an untouched `holdout` split).
+- [`references/art-directions-guide.md`](references/art-directions-guide.md) — Measured color/contrast/HueShift targets for 10 art directions (`Vanilla+`, `Industrial`, `Technology`, `Magic`, `Organic`, `Nature`, `Food`, `Minerals`, `Decorative`, `Modernization`).
+- [`scripts/ref_search.py`](scripts/ref_search.py) — Local SQLite reference search engine (set `MC_TEX_DB` or `--db` to your local index) with 4× contact sheet & palette export.
+- [`CHANGELOG.md`](CHANGELOG.md) — Full v1 → v2.1 evolution log.
 - [`references/sources-digest.md`](references/sources-digest.md) — Synthesized notes from the Blockbench Style Guide, Plantkillable's item/block/mob guides, The Pixel Bleed, BB Academy, Scuttle Crab timelapse, and SirIkaros.
 - [`references/color-theory-and-palettes.md`](references/color-theory-and-palettes.md) — HSV hue-shifting math and ready-to-use vanilla Jappa ramps.
 - [`references/materials-guide.md`](references/materials-guide.md) — Rendering recipes for wood, stone, metal, gems/ores, organic/food, foliage, glass, and fabric.

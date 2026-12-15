@@ -1,123 +1,64 @@
 ---
 name: minecraft-jappa-textures
 description: >-
-  Draw authentic Mojang / Jappa-style (vanilla 1.14+) Minecraft pixel-art textures:
-  16x16 items, seamless 16x16 blocks, and Box-UV mob/entity textures, rendered to
-  game-ready PNGs with 3D/tiling/inventory previews and an automated style audit.
-  Use when the user asks to draw, design, generate, critique or fix Minecraft
-  textures, resource-pack or mod assets (items, blocks, ores, tools, food, mobs),
-  or pixel art "in vanilla Minecraft style".
+  Draw authentic modern modded (Vanilla+, JAPPA+, Industrial, Tech, Magic,
+  Nature, Food) Minecraft pixel-art textures: 16x16 items, seamless/framed
+  16x16 blocks, and Box-UV mob textures, backed by empirical analysis of
+  53,237 indexed mod textures, local reference search, 3D/tiling/inventory
+  previews, and style auditing. Use when the user asks to draw, design,
+  modernize, critique, or fix Minecraft textures or resource-pack/mod assets.
 ---
 
-# Minecraft Texture Artist — Mojang / Jappa style
+# Minecraft Texture Artist — Modern Modded JAPPA+ (v2)
 
-Knowledge distilled (in full, transcripts + frames) from: Blockbench Wiki *Minecraft Style Guide*
-(MasterianoX); Plantkillable's *How to Texture an Item*, *Block Texturing 101*, *Do's and Don'ts of
-Texturing a Mob*; *The Pixel Bleed: Tips on Texturing Cubes*; Captain Atlas' *Scuttle Crab* timelapse;
-BB Academy #6 (color theory) and #7 (base materials); SirIkaros' "How to texture like Minecraft" 4-step
-sheet. Details and citations: [sources-digest.md](./references/sources-digest.md).
+Grounded in quantitative + visual pixel-anatomy analysis of **53,237 indexed textures** across 34 modern Minecraft mods & resource packs (`Create`, `Supplementaries`, `Malum`, `GregTechCEu Modern`, `GregTech Refreshed`, `Farmer's Delight`, `AE2`, `Oritech`, `Ad Astra`, `Oreganized`, `Quark`, `Team Abnormals`, `Modernity`, `Modernity Adjunct`, `Vanilla`, etc.), validated on an independent family-split `holdout` set.
 
-## The 12 rules (always enforce)
+## Reference Routing (Progressive Disclosure — load only what you need)
 
-1. **Every pixel is a decision.** Pencil-only thinking: no brush noise, no soft gradients, no random
-   speckle. Noise adds no information. Limited palette, deliberate clusters.
-2. **Value first.** Value (brightness) is the most important property of a palette; verify every
-   texture in grayscale. Items: high contrast. Blocks: contrast chosen by material
-   (terracotta = tiny, cobblestone = standard, bedrock = extreme).
-3. **Hue-shifted ramps, built from the midtone out.** Make the midtone, then ONE shadow and ONE
-   highlight, shade, then add more shades. Darker = cooler (toward blue/purple) and more saturated;
-   lighter = warmer (toward yellow) and less saturated. Keep steps even. Straight (value-only) ramps
-   only for materials that need them. Red/orange/yellow are hardest: shift less; gold = small value
-   steps, rich saturation, bright highlight. Never `#000000`; pure white only as a 1–2 px glint.
-4. **Palette size:** ~4–7 colours per material (items ≈ 7 total incl. 2 outline darks; mobs 4–7 per
-   material). Restrict yourself.
-5. **Light from the top-left** for items, blocks and the side faces of entities. On entities, top
-   faces are uniformly brighter, bottom faces uniformly darker; top & front brighter than bottom & back.
-6. **Shade the FORM, not the silhouette.** Ask: where does the light hit given this shape? Split the
-   object into planes (facets, sides, rods) and light each plane. Forbidden: pillow shading
-   (concentric bright-centre), pancake shading (light on one side, dark on the other, ignoring form),
-   a highlight line traced all around an item (only valid for genuinely flat objects like pottery
-   sherds), banding (straight "fat lines", staircase diagonals, "hugging" corners), unnecessary or
-   inconsistent dithering, jaggies (inconsistent line steps), mixels (no sub-pixel or upscaled detail).
-7. **Surface properties are the last pass.** Bumpy → dots of light & shadow. Shiny → prominent
-   highlights + high contrast (+ bounce light on the bottom-right rim for gems/glass). Matte → low
-   highlights. Rough/worn → sparse, consistent dithering. Texture direction → striations (stone is
-   horizontal, wood grain follows the plank/log).
-8. **Item outline = part of the shape.** Draw it early with the two darkest colours, darker AND more
-   saturated than the base. It brightens where light hits (top-left: outline goes 1–2 shades lighter),
-   and gets a second, darker colour on the bottom/right. Then "dirty" the inside: let neighbouring
-   shades flow into each other in small clusters so it does not look plastic.
-9. **Size by detail need — do not fill 16×16 by default.** Small or simple objects (nuggets, seeds,
-   berries, gems, keys, rings, small food) often look neater and more vanilla as compact 6–11 px
-   sprites. Use the full area (within 1 px of the edge) only when the object genuinely needs the
-   pixels to be readable (tools, weapons, armour, multi-part items). Consistency of pixel scale
-   matters more than filling the canvas. Silhouette must be iconic: readable at distance and distinct
-   from similar items (diamond vs lapis are both blue gems but read completely differently).
-10. **Item orientation:** rising diagonal (tools, swords, sticks, rods), front-facing (food, gems,
-    potions, ingots-ish), or other. Diagonals must keep a consistent step.
-11. **Blocks must tile.** Block out with 2–3 shades and check the 3×3 tile BEFORE detailed shading,
-    then keep re-checking. No lone high-contrast spot (polka-dot grid), no harsher seam at the wrap.
-    Shade with four questions: light direction? shape (what does light hit first)? texture
-    (striations, dithering)? reflectiveness (gold reflective, andesite glossy, cobblestone matte)?
-12. **Cubes on models: no pixel bleed.** Do not let a line/row of one colour run straight around a
-    cube edge onto the next face; break it with a darker or lighter pixel, offset line starts per
-    face, make dark lines longer on one side. Direction of dark lines changes perceived shape
-    (vertical streaks stretch tall, horizontal ones widen). Give 3 dark px on the right, 2 on the left
-    (asymmetry follows the top-left light). Shade the sides of every cube and the covered areas too.
+- **Category silhouette, outline & shading recipes (500-texture visual study):** [category-anatomy-500.md](./references/category-anatomy-500.md)
+- **Pixel-level craft & anti-programmer-art laws:** [pixel-craft-laws.md](./references/pixel-craft-laws.md)
+- **Empirical rules H1–H6 (measured ranges & holdout validation):** [empirical-rules.md](./references/empirical-rules.md)
+- **10 Art Directions (targets & exemplar mods):** [art-directions-guide.md](./references/art-directions-guide.md)
+- **Materials & palettes:** [materials-guide.md](./references/materials-guide.md), [color-theory-and-palettes.md](./references/color-theory-and-palettes.md)
+- **Asset types (items, blocks, mobs) & modded tech styles:** [asset-types.md](./references/asset-types.md), [modded-tech-styles.md](./references/modded-tech-styles.md)
+- **History & updates:** [CHANGELOG.md](./CHANGELOG.md)
+
+## Core Craft Laws (Always Enforce)
+
+1. **Compact, deliberate palette (H1):** Target **7–12 effective colors** on 16×16 (`< 35%` single-pixel orphans). Never use pure `#000000`; reserve `#FFFFFF` for 1–2 px glints.
+2. **Block vs Item contrast split (H2):**
+   - **Items:** High contrast (`125–160`), dark color-integrated outline (`+40..+65` darker than interior, lightened 1 step on top-left), clear top-left light (`TL−BR +12..+22`), compact detail-driven footprint (`7–13 px` for gems/food/small items).
+   - **Blocks:** Calm contrast (`75–110`, except machine fronts `~120–135`), soft light (`TL−BR +2..+8`), invisible wrap seams on tiling blocks.
+3. **Block face hierarchy (H3):** `front` (highest contrast/details) > `side` (vertical light falloff) > `top` (bright, calmer) > `bottom` (calmest/darkest).
+4. **No programmer-art / sterile gradients:**
+   - **Tech/Industrial casings:** No flat CSS-box borders! Use horizontal rolled-plate seam channels, brushed directional sheen, corner rivets (1 px highlight + 1 px shadow), and a `1 px` dark contact-shadow recess (`AO`) around screens/cores.
+   - **Crystals & Magic items:** No concentric rainbow bands! Use 1 bold luminous angular plane (3–4 px wide) + sharp facet drop into cool shadow + 2 px bounce-light rim + soft color-integrated outline.
+   - **Stone/Wood/Bricks:** Never copy-paste identical linear gradients across bricks. Give every brick unique horizontal grain clusters, use **2-tone mortar** (darker under overhangs, softer on vertical joints), and add `1 px` contact shadow beneath overhanging moss/vines.
+5. **Never trust metrics alone:** Automated audit warnings are heuristics; **visual inspection at 1×, 3×3 tiling, and 3D cube** is mandatory before delivery.
 
 ## Workflow
 
-### 1. Plan
-- Asset type (`item`/`block`/`mob`), size, material(s), orientation, **footprint** (rule 9).
-- Name 1–3 vanilla or modded references and study their palette (hue/sat/value spacing, colour count)
-  and cluster shapes. You can inspect any reference PNG directly with:
-  ```powershell
-  python "<skill-dir>/scripts/mc_tex.py" analyze reference.png
-  ```
-  See [materials-guide.md](./references/materials-guide.md), [asset-types.md](./references/asset-types.md),
-  and [modded-tech-styles.md](./references/modded-tech-styles.md) (Create, AE2, Oritech, MI/Industrial Upgrade).
-
-### 2. Palette
+### 1. Pull Targeted References (Local Indexed Search)
+Never guess a style from memory when the local `research` index is available. Pull 3–4 clean references + contact sheet:
 ```powershell
-python "<skill-dir>/scripts/mc_tex.py" ramp --hex "#2FB06A" --steps 6          # organic / gem
-python "<skill-dir>/scripts/mc_tex.py" ramp --hex "#D6A33A" --steps 5 --metal  # reflective
-python "<skill-dir>/scripts/mc_tex.py" ramp --hex "#7D7D80" --steps 5 --matte  # stone, dirt
+python "<skill-dir>/scripts/ref_search.py" --purpose block --material stone --name brick --max-colors 12 --limit 4 --sheet refs.png
 ```
-The generator is a starting point — hand-tune by eye (see
-[color-theory-and-palettes.md](./references/color-theory-and-palettes.md)). Keep keys mnemonic:
-`0`/`1` = outline darks, `2..6` = ramp dark→light, `w` = glint; second material uses letters.
+`read_file` `refs.png` to study exact cluster shapes, bevels, mortar tones, and palette spacing (never copy silhouettes).
 
-### 3. Draw the grid spec (JSON) in passes
-Spec: `name`, `type`, `palette` (`.` = transparent), `grid` (rows of equal length),
-optional `framed: true` (for beveled machine/architectural blocks), `top_grid` (block top face for
-the 3D preview), `boxes` (mob Box-UV cuboids).
-Mob layouts: generate a face-marked template first:
+### 2. Plan & Palette
+Pick asset type, art direction, material, footprint, and build a hue-shifted ramp (`shadow` = cooler + more saturated; `highlight` = warmer + less saturated):
 ```powershell
-python "<skill-dir>/scripts/mc_tex.py" template --boxes "body:0,0:8,4,6;leg:28,0:1,3,1" --size 64x32 --out crab.json
+python "<skill-dir>/scripts/mc_tex.py" ramp --hex "#2FB06A" --steps 6
 ```
-Passes (write the grid once per pass mentally, or iterate the file):
-1. **Shape / blockout** in a single midtone (items) or flat material patches per height level
-   (blocks/mobs). A good shape looks good already.
-2. **Outline / crevices** (item outline with 2 darkest; mortar, plank gaps, cracks).
-3. **Light planes**: one shadow + one highlight according to the form and top-left light.
-4. **Full ramp + surface properties** (shine, bumps, striations, glints, bounce light).
-5. **Clean-up**: kill banding, pillowing, orphans, jaggies, pixel bleed; dirty the clusters; lighten
-   the lit outline, double-darken the shadow outline.
 
-### 4. Render + audit
+### 3. Author Grid Spec (JSON) & Render + Audit
+Write the JSON spec (`name`, `type`, `palette`, `grid`, optional `framed: true`, `top_grid`, `boxes`) and render:
 ```powershell
 python "<skill-dir>/scripts/mc_tex.py" render spec.json --out tex.png --preview tex_preview.png
 ```
-Preview = zoom · context (inventory slot / 3×3 tiling + 3D block / 3D boxes) · grayscale value map ·
-1×/2×/3× native size on light & dark backgrounds · sorted palette. The audit flags pure black/white,
-low item contrast, wrong light direction, light outline, outline-hugging bands, noise, harsh tile
-seams, pillowing, mob top/bottom and front/back order, pixel bleed across cube folds.
 
-### 5. Critique (mandatory) and iterate
-`read_file` the preview and judge honestly: Reads at 1×? Iconic silhouette? Light clearly top-left
-and following the form? Material obvious? Tiling invisible? Then fix the grid and re-render.
-Warnings are heuristics — override them only with a reason.
-
-### 6. Deliver
-Game-ready PNGs (exact size, RGBA), plus `mc_tex.py sheet a.png b.png --out showcase.png` for overview.
-Resource-pack paths: `assets/minecraft/textures/item/…`, `…/block/…`, `…/entity/…`.
+### 4. Visual Critique & Iteration (Mandatory)
+`read_file` `tex_preview.png` and check honestly:
+- Does it look like a **real modern mod artist** drew it, or like a sterile procedural box/gradient?
+- Reads instantly at 1×? Distinct silhouette? No pillow-shading, no copy-paste bricks, no polka-dot tiling?
+- Fix flaws in `v2` (and `v3` if needed) until it passes visual inspection, then deliver exact RGBA PNGs.

@@ -1,0 +1,16 @@
+# Changelog — `minecraft-jappa-textures`
+
+## v2.1.0 (2026-12-15)
+- **500-Texture Deep Visual Study + 16 Pixel-by-Pixel 12× Masters:** Visually studied 500 diverse 16×16 research textures across 10 thematic categories (tools/weapons, armor, food/drinks, plants/nature, machines/casings, tech components, magic artifacts, minerals/ingots/gems, wood/stone/decor, organic/Biomancy) plus 16 iconic 12× pixel-grid masters.
+- **New Reference (`references/category-anatomy-500.md`):** Concrete silhouette, outline, perspective, and shading recipes per category (no dark top-left outline on soft food, 3/4 iso tech & ingots, curved modded tool handles, 3 machine architectures, organic muscle/fold ribbons).
+
+## v2.0.0 (2026-12-15)
+- **Empirical Dataset Backbone:** Built safe, read-only ingestion (`ingest.py`), multi-axis classification (`classify.py`), family-aware `research`/`holdout` split (`split.py`), and quantitative analysis (`analyze.py`) over **53,237 indexed textures** across 34 modern mods & resource packs (0 family leakage).
+- **Comparative Modernization Analysis:** Measured exact paired before/after deltas (`GregTechCEu → GregTech Refreshed`, `Actually Additions 1.12 → 1.21`, `Vanilla → Modernity`, `Mods → Modernity Adjunct`) and 3,702 block faces (`front > side > top > bottom`).
+- **Local Reference Search:** Added `scripts/ref_search.py` to pull 3–6 targeted references + 4× contact sheet + exact hex palettes strictly from `research`.
+- **Pixel-Anatomy Craft Laws (`references/pixel-craft-laws.md`):** Added concrete anti-programmer-art rules (Anti-CSS-Box casings, Angular Crystal Planes, Anti-Copy-Paste Masonry) verified through `v1 → v2 → v3` drawing iterations.
+- **Holdout Validation:** Independently validated H1, H3, H5 (PASS) and H2 (`+36` contrast, `2.2×` TL-BR, `+40.5` outline) on `4,683` unseen `holdout` textures.
+- **Progressive Disclosure:** Refactored `SKILL.md` into a compact router linking modular knowledge files (`empirical-rules.md`, `pixel-craft-laws.md`, `art-directions-guide.md`).
+
+## v1.0.0
+- Initial JAPPA-style skill distilled from Blockbench/Plantkillable tutorials + 32 manually inspected tech-mod textures and `mc_tex.py`.
