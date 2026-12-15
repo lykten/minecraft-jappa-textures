@@ -1,5 +1,12 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v3.2.1 (2026-12-16)
+- **User Calibration from `exp009` Practice Review (`references/user-taste-calibration.md`):**
+  - Slightly more **pastel, refined** blue/copper tones (`S` 10–15% softer than primary brights).
+  - Compact `6–8` color palettes accepted when tones are deep and intentional.
+  - Strict **3×3 seamless edge discipline** on tileable blocks (no heavy dark perimeter frames that double into harsh gridlines; reserve bold frames for CTM 2×2).
+  - **Two-layer depth in 3D glass/energy chambers** (deep interior + dithered/textured luminous core/bubbles + crisp surface specular — never plain linear gradients).
+
 ## v3.2.0 (2026-12-15)
 - **15-Texture User Calibration (`references/user-taste-calibration.md`):** Locked in the user's 10/10 North Star standard from `Q01` (`#02 AE2 formation_core` `c=15 gC=177 MCR=0.27` & `#06 AE2 spatial_storage` `c=12 gC=158 MCR=0.25`): crisp 3D/isometric planes, clean cool-silver/warm-accent harmony, `12–16` clean colors, soft colored outlines, and explicit bans on muddy dull palettes, harsh cheap purple/neon overload, flat single-color blocks, and mechanical vanilla recolors.
 
