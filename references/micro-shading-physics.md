@@ -13,3 +13,11 @@ Measured directly from 72 new 12× micro-anatomy masters (`DA01`–`DA08`, cumul
 | **Glass & Drinks** | `Create Builder's Tea`, `Let's Do Beer/Wine`, `Botania Flask` | Cool tint (`H210°–276°`, `S20–36%`) | Pale sky-blue rim (`H210° S14% V90%`) | Pale sky-blue `1 px` glass rim wraps vivid warm/emerald liquid; zero black outline on glass lips. |
 | **Carved Stone / Pillars** | `Quark Limestone Pillar`, `Create Ochrum`, `Team Abnormals Chiseled` | `S22–52%`, `V21–45%` | `S14–42%`, `V67–88%` | Recessed carvings put a `1 px` dark shadow along the **top-left** inner edge of the groove and a `1 px` bright catch-light along the **bottom-right** lip of the recess. |
 | **Leather & Cloth** | `Alex's Caves Book`, `Let's Do Hat`, `Eidolon Cloak`, `Malum Pouch` | `H320°–10°`, `S40–70%`, `V12–25%` | Warm tan/crimson (`S25–45%`, `V60–80%`) | Break flat leather with diagonal shading + `2 px` folds/stitching + contrasting brass/silver clasps or buckles. |
+
+## User-Calibrated Pastel Metallic Brass vs Copper (`exp009` v6–v8)
+
+- **Never darken shadows straight toward black** — always rotate hue along the color wheel while preserving saturation!
+- **Brass vs Copper vs Muddy Olive:**
+  - Stopping brass shadows at `H23°` looks **muddy/olive**.
+  - Pushing brass shadows all the way to `H5°` reads as **red copper**, not brass.
+  - **Exact Pastel Metallic Brass Sweet Spot:** `H50°` ivory (`#FCF4CA`) → `H43°` (`#EDCE82`) → `H35°` (`#D6A054`) → `H25°` (`#B36E3B`) → **`H14°` warm bronze-red shadow (`#87412B`)**.

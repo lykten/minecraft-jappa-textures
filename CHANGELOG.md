@@ -1,5 +1,9 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v3.3.0 (2026-12-16)
+- **Approved Showcase Examples Added (`examples/`):** Added user-approved original 16×16 Gold Standard item (`cryo_resonator_core.png`) and 9-cuboid 3D JSON model + `32×32` `1.00×` UV atlas + isometric render (`aether_condenser.json`, `aether_condenser_uv.png`, `aether_condenser_3d_render.png`).
+- **Brass vs Copper vs Olive Calibration (`references/micro-shading-physics.md`):** Locked in the exact user-verified Pastel Metallic Brass HSV ramp (`H50° → H43° → H35° → H25° → H14°`) preventing both muddy-olive (`H23°`) and red-copper (`H5°`) drift.
+
 ## v3.2.2 (2026-12-16)
 - **Edge Continuity Law (`references/uv-models-and-multiblocks.md`):** Added mandatory `up ↔ side` 90° edge tone harmonization (±1 step max) for 3D model UV islands (pedestals, brass caps, crystal finials) and 4-corner geometric symmetry for 3×3 tileable decorative blocks, verified on `exp009` v4.
 
