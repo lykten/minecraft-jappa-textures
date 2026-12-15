@@ -1,0 +1,30 @@
+{
+ "name": "gold_key", "type": "item",
+ "notes": "Compact rising-diagonal item (11x11) — reflective gold with warm orange-brown shadows, rich yellow midtones, and crisp pale-yellow specular glints. Ring bow at bottom-left, bit teeth at top-right.",
+ "palette": {
+  "0": "#5A2E0E",
+  "1": "#945214",
+  "2": "#CC821A",
+  "3": "#F0B92E",
+  "4": "#FCE268",
+  "w": "#FFF8C4"
+ },
+ "grid": [
+  "................",
+  "................",
+  "...........110..",
+  "..........1w40..",
+  ".........143210.",
+  "........1320230.",
+  ".......1320.00..",
+  "....111320......",
+  "...14w320.......",
+  "...140120.......",
+  "...132210.......",
+  "....0000........",
+  "................",
+  "................",
+  "................",
+  "................"
+ ]
+}

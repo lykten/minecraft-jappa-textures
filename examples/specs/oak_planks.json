@@ -1,0 +1,30 @@
+{
+ "name": "oak_planks", "type": "block",
+ "notes": "Seamless 16x16 vanilla-faithful oak planks: 4 horizontal planks of 4px height, 1px dark groove softened by elongated 2-4px lit top bevel streaks, staggered vertical joints, smooth horizontal wood grain (no isolated 1px noise).",
+ "palette": {
+  "0": "#4F381E",
+  "1": "#6B4E2A",
+  "2": "#8F6D3F",
+  "3": "#AD8952",
+  "4": "#C29D62",
+  "5": "#D4B47A"
+ },
+ "grid": [
+  "5544455444055444",
+  "3344332233133443",
+  "2233222221022332",
+  "0000000000000000",
+  "4455055445544445",
+  "3332134433322343",
+  "2221022332222322",
+  "0000000000000000",
+  "5544445544440554",
+  "3344332234431343",
+  "2233222223210222",
+  "0000000000000000",
+  "4455440554455444",
+  "3443321334433343",
+  "2322210223322232",
+  "0000000000000000"
+ ]
+}

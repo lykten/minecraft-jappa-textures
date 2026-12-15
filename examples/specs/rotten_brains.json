@@ -1,0 +1,33 @@
+{
+ "name": "rotten_brains", "type": "item",
+ "notes": "Front-facing organic item, compact 12x10 walnut/oval brain silhouette (rounded lobes, NOT heart-pointed) with small severed stem. Convoluted gyri clusters and necrotic olive-green rot patches. Top-left light, zero stray noise.",
+ "palette": {
+  "0": "#2E1624",
+  "1": "#542838",
+  "2": "#7D424E",
+  "3": "#A66266",
+  "4": "#C98A82",
+  "5": "#E3B3A1",
+  "a": "#34421E",
+  "b": "#5A6E2D",
+  "c": "#889E3C"
+ },
+ "grid": [
+  "................",
+  "................",
+  "....111..111....",
+  "...1543114430...",
+  "..154332133ba0..",
+  "..14322312bcc0..",
+  "..13343212bba0..",
+  "..122321122220..",
+  "...0222122210...",
+  "....00012000....",
+  "......0110......",
+  ".......00.......",
+  "................",
+  "................",
+  "................",
+  "................"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "name": "arcane_wand", "type": "item",
+ "notes": "Rising-diagonal magical wand/staff (14x14) — crooked darkwood handle, gold ferruled collar, and a faceted glowing cyan-violet arcane crystal at the tip with two tiny starlight sparks.",
+ "palette": {
+  "0": "#24131E",
+  "1": "#4A2734",
+  "2": "#754246",
+  "3": "#A3685A",
+  "g": "#8A4D14",
+  "h": "#E8B230",
+  "a": "#1C245C",
+  "b": "#3458B8",
+  "c": "#4EC2EB",
+  "d": "#9CF0FF",
+  "w": "#F0FFFF"
+ },
+ "grid": [
+  "................",
+  "...........a.w..",
+  "..........adba..",
+  ".........adwcba.",
+  "........a.dcba..",
+  ".......w.ghba...",
+  "........ghga....",
+  ".......1320.....",
+  "......1320......",
+  ".....1210.......",
+  "....1320........",
+  "...1210.........",
+  "..1210..........",
+  "..000...........",
+  "................",
+  "................"
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "name": "create_brass_gearbox", "type": "block", "framed": true,
+ "notes": "Create-style brass casing gearbox: 2px warm brass trim (terracotta shadows -> creamy yellow highlights) with corner rivets, 1px deep dark-oak inner shadow lip, recessed dark oak planks, and a central iron shaft bore.",
+ "palette": {
+  "0": "#301E0E",
+  "1": "#4F3319",
+  "2": "#6B4726",
+  "3": "#875D34",
+  "a": "#6E3D24",
+  "b": "#995A3D",
+  "c": "#D69C40",
+  "d": "#F7C863",
+  "e": "#FFEB94",
+  "s": "#242629",
+  "t": "#4A4E52",
+  "u": "#7B8084"
+ },
+ "grid": [
+  "bdeddddddddddcba",
+  "eeccccccccccccba",
+  "dc000000000000ba",
+  "dc023221232220ba",
+  "dc012110121110ba",
+  "dc02320tt02320ba",
+  "dc0220tust0220ba",
+  "dc0110ussu0110ba",
+  "dc0220tust0220ba",
+  "dc02320tt02320ba",
+  "dc012110121110ba",
+  "dc023221232220ba",
+  "dc012110121110ba",
+  "dc000000000000ba",
+  "bcbbbbbbbbbbbbaa",
+  "abaaaaaaaaaaaaaa"
+ ]
+}

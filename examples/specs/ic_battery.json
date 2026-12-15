@@ -1,0 +1,35 @@
+{
+ "name": "ic_battery", "type": "item",
+ "notes": "Compact IndustrialCraft Modern RE-Battery / Energy Cell (9x12) — copper-capped cylindrical battery with dark steel casing and glowing emerald EU charge bars.",
+ "palette": {
+  "0": "#1F242E",
+  "1": "#3B4252",
+  "2": "#616C80",
+  "3": "#929EB3",
+  "4": "#CBD4E6",
+  "c": "#6B3018",
+  "d": "#BA6230",
+  "k": "#F0A464",
+  "g": "#1E6E36",
+  "l": "#4CE068",
+  "w": "#DCFFE4"
+ },
+ "grid": [
+  "................",
+  "................",
+  "......ccc.......",
+  ".....ckddc......",
+  "....1433210.....",
+  "....1300010.....",
+  "....13wlg10.....",
+  "....1300010.....",
+  "....12wlg10.....",
+  "....1200010.....",
+  "....12llg10.....",
+  "....1221110.....",
+  ".....ckddc......",
+  "......000.......",
+  "................",
+  "................"
+ ]
+}

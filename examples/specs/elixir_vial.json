@@ -1,0 +1,36 @@
+{
+ "name": "elixir_vial", "type": "item",
+ "notes": "Front-facing compact potion vial (10x12) — cork stopper, crisp cyan-tinted glass neck/rim with specular streak, glowing magenta-purple elixir inside with top-left light and bottom-right bounce light.",
+ "palette": {
+  "0": "#2D1838",
+  "1": "#543266",
+  "2": "#8A367E",
+  "3": "#C44594",
+  "4": "#F070B4",
+  "5": "#FFB0DC",
+  "g": "#5D7A8C",
+  "h": "#9CC0D4",
+  "w": "#ECFAFF",
+  "a": "#52321C",
+  "b": "#8C5B34",
+  "c": "#BA8452"
+ },
+ "grid": [
+  "................",
+  "................",
+  "......aaa.......",
+  "......cba.......",
+  ".....ghhgg......",
+  "......gwg.......",
+  ".....ghwwg......",
+  "....1544320.....",
+  "...15w433210....",
+  "...144332230....",
+  "...133222120....",
+  "....0122110.....",
+  ".....00000......",
+  "................",
+  "................",
+  "................"
+ ]
+}

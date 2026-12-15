@@ -1,0 +1,24 @@
+{
+ "name": "ruby_ore", "type": "block",
+ "notes": "Vanilla-like stone host (matte, horizontal 2-4px striations) with four distinct faceted ruby clusters: glint top-left, darkest contact shadow bottom-right.",
+ "palette": {"a": "#5F5F66", "b": "#747479", "c": "#8A8A8F", "d": "#A0A0A4",
+             "0": "#4A0C22", "1": "#8E1530", "2": "#C9243F", "3": "#F0525A", "4": "#FF9C8C"},
+ "grid": [
+  "cccbbccccdddcccc",
+  "ccdddcccbbbcccbb",
+  "bb342cccccccddcc",
+  "cc2321aacccccccc",
+  "dd1210cccbbbcccc",
+  "ccc00ddccc34ccdd",
+  "ccbbbcccc3421ccc",
+  "cccccccdd2210ccc",
+  "cddcccbccc00bbbb",
+  "cccccbbacccddccc",
+  "bbccc34ccccccccc",
+  "cccc3421cbbbcccc",
+  "cccc2210cccdd34c",
+  "ccbba00cdccc2210",
+  "dccccccccccbb10d",
+  "ccdddccbcccccccc"
+ ]
+}

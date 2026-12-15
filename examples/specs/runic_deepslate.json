@@ -1,0 +1,33 @@
+{
+ "name": "runic_deepslate", "type": "block",
+ "notes": "Seamless 16x16 carved arcane deepslate block — framed dark slate stone with recessed glowing violet-magenta magic rune and soft purple light spill onto adjacent bevels.",
+ "palette": {
+  "0": "#1A1B24",
+  "1": "#2C2E3B",
+  "2": "#414454",
+  "3": "#585C70",
+  "4": "#72778C",
+  "a": "#4E1D66",
+  "b": "#8E34B8",
+  "c": "#D466F2",
+  "w": "#FCE6FF"
+ },
+ "grid": [
+  "3443343334333320",
+  "4222222222222210",
+  "3211111aa1111110",
+  "321221abca122110",
+  "42121abwwba12110",
+  "3211abcaacba1110",
+  "321abca22acba110",
+  "32abwa2bb2awba10",
+  "42abca2bb2acba10",
+  "321abca22acba110",
+  "3211abcaacba1110",
+  "32121abwwba12110",
+  "321221abca122110",
+  "2211111aa1111110",
+  "2111111111111110",
+  "0000000000000000"
+ ]
+}

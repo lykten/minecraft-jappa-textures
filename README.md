@@ -1,0 +1,55 @@
+# Minecraft Jappa-Style Texture Artist Skill
+
+An AI agent skill + zero-dependency Python pixel-art toolkit for drawing authentic **Mojang / Jappa-style (vanilla 1.14+)** and **mod-grade** Minecraft textures — items, seamless blocks, framed tech machines, and Box-UV mob sheets.
+
+## Showcase Examples
+
+### Items (Gems, Tools, Magic, Tech & Organic)
+![Item Textures Showcase](examples/showcase_items.png)
+
+### Blocks, Tech Machines & Box-UV Mobs
+![Blocks & Mobs Showcase](examples/showcase_blocks_mobs.png)
+
+### Inspection Previews (Inventory Slot / 3×3 Tiling / 3D Isometric / Grayscale Value Check)
+| Create-Style Brass Gearbox | IC Modern Thermal Generator | Arcane Grimoire |
+| :---: | :---: | :---: |
+| ![Brass Gearbox Preview](examples/previews/create_brass_gearbox_preview.png) | ![IC Generator Preview](examples/previews/ic_generator_preview.png) | ![Grimoire Preview](examples/previews/grimoire_preview.png) |
+
+## What's Inside
+
+- [`SKILL.md`](SKILL.md) — Core 12 Jappa rules (hue-shifted palettes, top-left directional lighting, cluster shading, selective outlines, size-by-detail-need footprint rule, anti-pixel-bleed on cube folds, and mandatory visual critique loop).
+- [`references/sources-digest.md`](references/sources-digest.md) — Synthesized notes from the Blockbench Style Guide, Plantkillable's item/block/mob guides, The Pixel Bleed, BB Academy, Scuttle Crab timelapse, and SirIkaros.
+- [`references/color-theory-and-palettes.md`](references/color-theory-and-palettes.md) — HSV hue-shifting math and ready-to-use vanilla Jappa ramps.
+- [`references/materials-guide.md`](references/materials-guide.md) — Rendering recipes for wood, stone, metal, gems/ores, organic/food, foliage, glass, and fabric.
+- [`references/asset-types.md`](references/asset-types.md) — Rules for 16×16 items, seamless blocks, and Box-UV entity textures.
+- [`references/modded-tech-styles.md`](references/modded-tech-styles.md) — Quantitative & visual study of real textures from **Create**, **Applied Energistics 2**, **Oritech**, and **Modern Industrialization / Industrial Upgrade**.
+- [`scripts/mc_tex.py`](scripts/mc_tex.py) — Zero-dependency pure Python 3 CLI toolkit:
+  - `ramp` — generate hue-shifted Jappa ramps (`--metal`, `--matte`)
+  - `render` — compile JSON pixel grids to native RGBA PNGs + inspection preview sheets + automated style audit
+  - `analyze` — inspect any reference PNG (palette, color count, luminance spread, HSV saturation curve, light direction)
+  - `template` — generate face-marked Box-UV mob grids
+  - `sheet` — combine multiple textures into an upscaled showcase sheet
+- [`examples/`](examples/) — 18 ready-to-use PNG textures, JSON specs, and inspection previews.
+
+## Quick Start
+
+```bash
+# Generate a hue-shifted starting palette
+python scripts/mc_tex.py ramp --hex "#D69C40" --steps 5 --metal
+
+# Render a JSON texture spec to PNG + inspection preview + style audit
+python scripts/mc_tex.py render examples/specs/create_brass_gearbox.json \
+  --out out/create_brass_gearbox.png \
+  --preview out/create_brass_gearbox_preview.png
+
+# Analyze any vanilla or modded reference PNG
+python scripts/mc_tex.py analyze examples/textures/create_brass_gearbox.png
+```
+
+## Installing as an Agent Skill
+
+Copy this folder into your agent's skills directory (for example `~/.gemini/config/skills/minecraft-jappa-textures/` or `.claude/skills/minecraft-jappa-textures/`).
+
+## License
+
+MIT

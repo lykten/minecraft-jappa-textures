@@ -1,0 +1,35 @@
+{
+ "name": "ic_generator_side", "type": "block",
+ "notes": "IndustrialCraft Modern Generator side casing — brushed steel frame with corner bolts, industrial yellow-black caution strip along the bottom, and recessed copper-rimmed EU output port in the center.",
+ "palette": {
+  "0": "#232833",
+  "1": "#3B4252",
+  "2": "#596375",
+  "3": "#7D889C",
+  "4": "#A3AEC2",
+  "5": "#CCD5E6",
+  "c": "#6E331B",
+  "d": "#B35D2E",
+  "k": "#E89658",
+  "y": "#E6B422",
+  "z": "#9E7014"
+ },
+ "grid": [
+  "4555555555555541",
+  "5333333333333320",
+  "5342333333334220",
+  "5321333333332120",
+  "5333300000033220",
+  "53330kkdddc03220",
+  "53330k0000c03220",
+  "53330d0120c03220",
+  "53330d0210c03220",
+  "53330d0000c03220",
+  "53330dcccc003220",
+  "5333300000033220",
+  "5322222222222220",
+  "53yy00yy00yy0020",
+  "5200zz00zz00zz10",
+  "1000000000000000"
+ ]
+}

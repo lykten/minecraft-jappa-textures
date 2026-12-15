@@ -1,0 +1,36 @@
+{
+ "name": "grimoire", "type": "item",
+ "notes": "Crisp rectangular witch's grimoire (10x12) — straight leather spine on the left, sharp gold corner clasps, glowing cyan arcane rune in the center of the plum cover, and shaded parchment pages visible along the right edge.",
+ "palette": {
+  "0": "#1F0D2E",
+  "1": "#3D1B54",
+  "2": "#612D7A",
+  "3": "#86469E",
+  "4": "#B074CC",
+  "g": "#8C5214",
+  "h": "#E8B030",
+  "j": "#FFF099",
+  "p": "#786854",
+  "q": "#B8A688",
+  "c": "#38C8E0",
+  "w": "#DCFFFF"
+ },
+ "grid": [
+  "................",
+  "................",
+  "...1111111110...",
+  "...1jh3333h00...",
+  "...14432222q0...",
+  "...1432c222q0...",
+  "...133cw222q0...",
+  "...1322c222p0...",
+  "...13222222p0...",
+  "...12222222p0...",
+  "...1222222gp0...",
+  "...1gg222gg00...",
+  "...000000000....",
+  "................",
+  "................",
+  "................"
+ ]
+}
