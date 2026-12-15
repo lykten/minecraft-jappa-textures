@@ -1,5 +1,9 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v2.4.0 (2026-12-15)
+- **Frontier Study (+569 assets; cumulative ~2,440 visually studied textures & 231 pixel-grid masters):** Studied 449 specialized 16×16 textures + 72 new pixel-grid masters (bows/staves, helms/shields, books/rings/amulets, lanterns/doors/windows, emissive glow, crops) + 24 `32×32` masters + 12 Mob Box-UVs + 12 animated frame strips.
+- **New Reference (`references/frontier-32px-mobs-anim.md`):** Rules for 32×32 JAPPA+ scaling, 4 canonical animation patterns, Mob Box-UV face discipline, and specialized 16×16 item/block anatomy.
+
 ## v2.3.0 (2026-12-15)
 - **Mega Visual & Pixel-Grid Study (~1,870 textures + 159 pixel-grid masters):** Visually studied 1,186 additional high-craft textures across 15 mega-sheets (`M01`–`M15`) and dissected 109 new pixel-grid masters (`P01`–`P10`).
 - **New Reference (`references/master-craft-secrets.md`):** Distilled the exact AAA modded craft gap — silhouette storytelling (flamberge blades, custom decanters, neck ribbons, overflowing foam), 2–3 material richness (`11–16` colors), deep 5–8 vein ore carving, and cross-temperature color drama.
