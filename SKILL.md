@@ -15,6 +15,7 @@ Grounded in quantitative + visual pixel-anatomy analysis of **53,237 indexed tex
 
 ## Reference Routing (Progressive Disclosure — load only what you need)
 
+- **Large-Scale Statistical Correlations, Goldilocks `MCR` & Family Invariants (40,067 textures):** [statistical-correlations-40k.md](./references/statistical-correlations-40k.md)
 - **Surface Depth, Material Dynamics & Exact 0..15 Book Coordinates (Anti-Plastic & Anti-Soup):** [surface-depth-and-dynamics.md](./references/surface-depth-and-dynamics.md)
 - **3D JSON Models, UV Atlases (16×/32×/64×) & Multiblock / CTM 2×2 Architecture (2,215 paired models):** [uv-models-and-multiblocks.md](./references/uv-models-and-multiblocks.md)
 - **JSON-aware 32×32 taxonomy, Good-vs-Weak quality filter, 16×16 Book blueprint & Mod signatures:** [json-32x-and-quality-filter.md](./references/json-32x-and-quality-filter.md)

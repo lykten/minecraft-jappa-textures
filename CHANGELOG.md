@@ -1,5 +1,10 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v2.9.0 (2026-12-15)
+- **Large-Scale Correlation & Invariant Mining (`references/statistical-correlations-40k.md`):** Mined **40,067** non-utility `research` textures (`9,751` 16×16 items, `8,325` 16×16 tileable blocks, `1,144` multi-texture families).
+- **Universal Goldilocks `MCR` (`local_contrast / global_contrast`) Constant:** Proved all 12 top mods (`Create 0.22` → `Ars Nouveau 0.28`) and all 10 materials (`0.23–0.28`) converge to `MCR = 0.16–0.28` (`< 0.12` = flat/plastic, `> 0.35` = noisy pixel-soup), visually verified on `C02`.
+- **5 Non-Trivial Spearman Laws + Family Invariance Hierarchy:** Quantified `hue_shift_abs ↔ global_contrast` (`r = +0.475`), `effective_colors_95 ↔ orphan_ratio` (`r = +0.572`), `sat_shadow_minus_hl ↔ outline_sat_delta` (`r = +0.410`), and 95.4% palette-size cohesion across 1,144 families.
+
 ## v2.8.0 (2026-12-15)
 - **Deep Study of Surface Depth, Material Dynamics & Exact Book Coordinates (`references/surface-depth-and-dynamics.md`):** Dissected 43 high-magnification (`12×–16×`) coordinate & UV sub-island masters (`DD01`–`DD04`) solving the Pendulum Trap (noisy pixel-soup vs flat plastic fills).
 - **4 Verified Laws Added:** Horizontal Cylindrical Sheen Sweeps on narrow `2–4 px` 3D UV trims (`Malum 11×3`, `AE2 7×4`, `Create 5×5`), Macro-Breakup + Gradient Bevels on living metal/stone (`Create brass_block`, `asurine_cut_polished`), Recessed-Frame vs Raised-Center hierarchy, and the exact `0..15` Sandwiched-Pages Book silhouette verified across 7/7 iconic books (`Vanilla`, `Supplementaries`, `Alex's Caves`, `Ars Nouveau`, `BetterEnd`).
