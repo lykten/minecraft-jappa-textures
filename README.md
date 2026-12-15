@@ -11,9 +11,16 @@ An AI agent skill + zero-dependency Python pixel-art toolkit for drawing authent
 ![Blocks & Mobs Showcase](examples/showcase_blocks_mobs.png)
 
 ### Inspection Previews (Inventory Slot / 3×3 Tiling / 3D Isometric / Grayscale Value Check)
-| Create-Style Brass Gearbox | IC Modern Thermal Generator | Arcane Grimoire |
+| Crimson Arcane Solar Panel (Top + Side) | Astral Decanter (v2.3) | 32×32 Astral Reaper Scythe (v2.4) |
 | :---: | :---: | :---: |
-| ![Brass Gearbox Preview](examples/previews/create_brass_gearbox_preview.png) | ![IC Generator Preview](examples/previews/ic_generator_preview.png) | ![Grimoire Preview](examples/previews/grimoire_preview.png) |
+| ![Crimson Solar Panel Preview](examples/previews/crimson_solar_panel_preview.png) | ![Astral Decanter Preview](examples/previews/astral_decanter_preview.png) | ![Astral Reaper Scythe 32x Preview](examples/previews/astral_reaper_scythe_32x_preview.png) |
+
+| Void Flamberge (v2.3) | Tome of Embers (v2.4) | Create-Style Brass Gearbox |
+| :---: | :---: | :---: |
+| ![Void Flamberge Preview](examples/previews/void_flamberge_preview.png) | ![Tome of Embers Preview](examples/previews/tome_of_embers_preview.png) | ![Brass Gearbox Preview](examples/previews/create_brass_gearbox_preview.png) |
+
+### 8-Frame Animated Block Strip (`16×128` + `.png.mcmeta`)
+![Arcane Flux Core 8-Frame Animation Preview](examples/previews/arcane_flux_core_anim_preview.png)
 
 ## What's Inside
 
