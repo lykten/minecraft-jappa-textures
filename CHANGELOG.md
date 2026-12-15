@@ -1,5 +1,8 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v3.5.0 (2026-12-16)
+- **Q02 Calibration Integrated (27 User-Rated Textures Total in `references/user-taste-calibration.md`):** Expanded the 10/10 North Star table across all 7 major categories — adding `AE2 processing_pattern` (isometric flat object with thickness), `Create zinc_block` & `Ad Astra 3` (`3×3` metal blocks), `Galosphere pastel_pink_salt_bricks` (`3×3` pastel bricks), `Farmer's Delight noodle_soup` (complex 21-color food), and `Galosphere preserved_flesh` (pastel organic). Confirmed bans on muddy beige runes, neon-pink/clashing-red inserts, and heavy small-surface dithering.
+
 ## v3.4.0 (2026-12-16)
 - **README Showcase Updated:** Added `Cryo Resonator Core`, `Chronicle of Frost`, and 3D `Aether Condenser` (`JSON + 32×32 UV + 3D render`) to the top of `README.md`.
 - **`3×3` Seamless Metal & Hue-Shift Band Study (`DS01`–`DS02`, `Q02`):** Measured the **`|ΔH| = 24°–35°`** golden Hue-Shift band on 12 high-craft masters and documented `3×3` forged metal block architecture (`Create andesite_block / zinc_block`, `Ad Astra steel_block`) in `references/micro-shading-physics.md`.
