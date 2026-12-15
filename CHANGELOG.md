@@ -1,5 +1,9 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v3.4.0 (2026-12-16)
+- **README Showcase Updated:** Added `Cryo Resonator Core`, `Chronicle of Frost`, and 3D `Aether Condenser` (`JSON + 32×32 UV + 3D render`) to the top of `README.md`.
+- **`3×3` Seamless Metal & Hue-Shift Band Study (`DS01`–`DS02`, `Q02`):** Measured the **`|ΔH| = 24°–35°`** golden Hue-Shift band on 12 high-craft masters and documented `3×3` forged metal block architecture (`Create andesite_block / zinc_block`, `Ad Astra steel_block`) in `references/micro-shading-physics.md`.
+
 ## v3.3.0 (2026-12-16)
 - **Approved Showcase Examples Added (`examples/`):** Added user-approved original 16×16 Gold Standard item (`cryo_resonator_core.png`) and 9-cuboid 3D JSON model + `32×32` `1.00×` UV atlas + isometric render (`aether_condenser.json`, `aether_condenser_uv.png`, `aether_condenser_3d_render.png`).
 - **Brass vs Copper vs Olive Calibration (`references/micro-shading-physics.md`):** Locked in the exact user-verified Pastel Metallic Brass HSV ramp (`H50° → H43° → H35° → H25° → H14°`) preventing both muddy-olive (`H23°`) and red-copper (`H5°`) drift.

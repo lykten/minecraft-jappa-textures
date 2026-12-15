@@ -21,3 +21,5 @@ Measured directly from 72 new 12× micro-anatomy masters (`DA01`–`DA08`, cumul
   - Stopping brass shadows at `H23°` looks **muddy/olive**.
   - Pushing brass shadows all the way to `H5°` reads as **red copper**, not brass.
   - **Exact Pastel Metallic Brass Sweet Spot:** `H50°` ivory (`#FCF4CA`) → `H43°` (`#EDCE82`) → `H35°` (`#D6A054`) → `H25°` (`#B36E3B`) → **`H14°` warm bronze-red shadow (`#87412B`)**.
+- **Measured Golden Hue-Shift Band (`DS02` 12× Masters):** High-craft modded items (`Create copper_diving_helmet +25°`, `Ars shapers_focus +28°`, `AE2 calculation_processor -28°`, `Galosphere opal_flakes -27°`, `Create blaze_cake +34°`) consistently rotate **`|ΔH| = 24°–35°`** from shadow to highlight.
+- **Seamless `3×3` Forged Metal Blocks (`DS01`):** Use **vertical or horizontal brushed grain** (`Create zinc_block`, `andesite_block`, `Ad Astra steel_block`, `ad_astra: 3`) rather than edge-breaking diagonals, and keep outer borders calm mid-dark (`ΔV ≈ 20–30%`, never near-black) so 4-block corners fuse cleanly into unified architectural studs.
