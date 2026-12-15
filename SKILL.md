@@ -15,7 +15,8 @@ Grounded in quantitative + visual pixel-anatomy analysis of **53,237 indexed tex
 
 ## Reference Routing (Progressive Disclosure — load only what you need)
 
-- **AAA modded craft secrets (2,440+ textures & 231 pixel-grid masters):** [master-craft-secrets.md](./references/master-craft-secrets.md)
+- **Micro-shading & exact HSV material physics (2,910+ textures & 303 pixel-grid masters):** [micro-shading-physics.md](./references/micro-shading-physics.md)
+- **AAA modded craft secrets:** [master-craft-secrets.md](./references/master-craft-secrets.md)
 - **32×32, Mob Box-UVs, Animations & specialized 16×16 (books, rings, bows, lamps, glow):** [frontier-32px-mobs-anim.md](./references/frontier-32px-mobs-anim.md)
 - **Category silhouette, outline & shading recipes (500-texture visual study):** [category-anatomy-500.md](./references/category-anatomy-500.md)
 - **Pixel-level craft & anti-programmer-art laws:** [pixel-craft-laws.md](./references/pixel-craft-laws.md)

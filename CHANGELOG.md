@@ -1,5 +1,9 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v2.5.0 (2026-12-15)
+- **Micro-Detail & HSV Physics Study (+472 fresh unseen assets; cumulative ~2,910 visually studied textures & 303 pixel-grid masters):** Studied 400 fresh unseen textures (`D01`–`D04`) + 72 new 12× micro-anatomy masters (`DA01`–`DA08`) with exact shadow→highlight HSV endpoint readouts.
+- **New Reference (`references/micro-shading-physics.md`):** Measured HSV shadow→highlight recipes for Gold/Brass (`H349°–10°` shadow → `H49°–60°` ivory highlight), Steel/Silver, Gems (`S60–86%` → `S0–10%`), Gourmet Food (`H0°–10°` roasted shadows), Glass, Carved Stone reliefs, and Leather/Cloth.
+
 ## v2.4.0 (2026-12-15)
 - **Frontier Study (+569 assets; cumulative ~2,440 visually studied textures & 231 pixel-grid masters):** Studied 449 specialized 16×16 textures + 72 new pixel-grid masters (bows/staves, helms/shields, books/rings/amulets, lanterns/doors/windows, emissive glow, crops) + 24 `32×32` masters + 12 Mob Box-UVs + 12 animated frame strips.
 - **New Reference (`references/frontier-32px-mobs-anim.md`):** Rules for 32×32 JAPPA+ scaling, 4 canonical animation patterns, Mob Box-UV face discipline, and specialized 16×16 item/block anatomy.
