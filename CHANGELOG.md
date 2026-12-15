@@ -1,5 +1,8 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v3.2.0 (2026-12-15)
+- **15-Texture User Calibration (`references/user-taste-calibration.md`):** Locked in the user's 10/10 North Star standard from `Q01` (`#02 AE2 formation_core` `c=15 gC=177 MCR=0.27` & `#06 AE2 spatial_storage` `c=12 gC=158 MCR=0.25`): crisp 3D/isometric planes, clean cool-silver/warm-accent harmony, `12–16` clean colors, soft colored outlines, and explicit bans on muddy dull palettes, harsh cheap purple/neon overload, flat single-color blocks, and mechanical vanilla recolors.
+
 ## v3.1.0 (2026-12-15)
 - **Grand Deep-Dive Study (+580 fresh unseen assets; cumulative ~4,170+ visually studied textures & 440+ pixel-grid masters):** Visually studied 520 fresh textures across all 8 domains (`G01`–`G08`) + 12 complete `Top/Side/Front` multi-face blocks (`GA02`), 12 animated strips (`GA03`), 24 exotic-material & micro-composition 12× masters (`GA04`–`GA05`), 8 Mob Box-UV skins (`GA06`), and built 15-item user calibration board (`Q01`).
 - **New Reference (`references/multiface-anim-mobs-craft.md`):** Codified Shared Y-Strata Alignment for multi-face blocks, 4 canonical animation architectures, 3-Zone 16×16 micro-composition & hollow-cavity depth, and 12-color Mob Box-UV discipline (even at `128×128`).

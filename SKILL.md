@@ -15,6 +15,7 @@ Grounded in quantitative + visual pixel-anatomy analysis of **53,237 indexed tex
 
 ## Reference Routing (Progressive Disclosure — load only what you need)
 
+- **User-Calibrated Gold Standard (`#02` & `#06` 10/10 North Star — read FIRST for default taste!):** [user-taste-calibration.md](./references/user-taste-calibration.md)
 - **Multi-Face Blocks (`Top/Side/Front`), Animations, 16×16 Micro-Composition & 12-Color Mob Box-UVs:** [multiface-anim-mobs-craft.md](./references/multiface-anim-mobs-craft.md)
 - **Craft Nuances — Color Ramp Rhythm, S-Curve, Diagonal AA & Sel-Out (441 fresh assets + 50 full-ramp 12× masters):** [craft-nuances-ramps-and-selout.md](./references/craft-nuances-ramps-and-selout.md)
 - **Large-Scale Statistical Correlations, `MCR` Spectrum & Family Invariants (40,067 textures):** [statistical-correlations-40k.md](./references/statistical-correlations-40k.md)

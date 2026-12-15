@@ -1,0 +1,18 @@
+# User-Calibrated Aesthetic Gold Standard (Q01 — 15-Texture Calibration)
+
+Direct visual calibration from the user rating 15 diverse dataset textures (`#01..#15` on `Q01_calibration_16_textures.png`). Treat these two 10/10 exemplars as the **North Star** for default style, color harmony, form clarity, and shading polish.
+
+---
+
+## 1. The 10/10 North Star Exemplars
+
+| Exemplar | Metrics | Why It Scored 10/10 |
+|---|---|---|
+| **`#02` `AE2: formation_core`** | `c=15`, `gC=177`, `MCR=0.27` | **Pure, clean palette** (cool silver + luminous ice-blue), crystal-clear 3D spherical/ring form, rich smooth shading, **soft cool-blue/slate outline** (zero harsh black!), crisp specular highlights |
+| **`#06` `AE2: spatial_storage`** | `c=12`, `gC=158`, `MCR=0.25` | **Crisp 3/4 isometric geometry** with distinct top/left/right planes, clean brushed silver base + **deliberate warm copper-orange focal accents**, sharp bevel glints, zero muddiness |
+
+### Target Numbers for the Gold Standard
+- **Colors:** `12–16` clean, purposeful tones (avoid `< 8` primitive ramps like `#04`, avoid muddy/desaturated dullness like `#01` & `#07`).
+- **Contrast & Dynamics:** `gC = 150–185` on items, **`MCR = 0.24–0.27`**.
+- **Color Harmony:** Clean, noble base (cool silver/steel, warm brass, clean stone/wood) paired with **1–2 clean focal accents** (ice-blue, warm copper/amber, clean emerald).
+- **Avoid:** Muddy beige/brown palettes (`#01`), harsh cheap magenta/purple glows (`#03`), oversaturated neon overload (`#05`, `#15`), unreadable silhouettes (`#08`), flat untextured single-color blocks (`#10`), and mechanical vanilla recolors (`#12`, `#14`).
