@@ -15,7 +15,8 @@ Grounded in quantitative + visual pixel-anatomy analysis of **53,237 indexed tex
 
 ## Reference Routing (Progressive Disclosure — load only what you need)
 
-- **Micro-shading & exact HSV material physics (2,910+ textures & 303 pixel-grid masters):** [micro-shading-physics.md](./references/micro-shading-physics.md)
+- **JSON-aware 32×32 taxonomy, Good-vs-Weak quality filter, 16×16 Book blueprint & Mod signatures:** [json-32x-and-quality-filter.md](./references/json-32x-and-quality-filter.md)
+- **Micro-shading & exact HSV material physics (3,050+ textures & 315 pixel-grid masters):** [micro-shading-physics.md](./references/micro-shading-physics.md)
 - **AAA modded craft secrets:** [master-craft-secrets.md](./references/master-craft-secrets.md)
 - **32×32, Mob Box-UVs, Animations & specialized 16×16 (books, rings, bows, lamps, glow):** [frontier-32px-mobs-anim.md](./references/frontier-32px-mobs-anim.md)
 - **Category silhouette, outline & shading recipes (500-texture visual study):** [category-anatomy-500.md](./references/category-anatomy-500.md)
