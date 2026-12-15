@@ -1,5 +1,9 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v3.1.0 (2026-12-15)
+- **Grand Deep-Dive Study (+580 fresh unseen assets; cumulative ~4,170+ visually studied textures & 440+ pixel-grid masters):** Visually studied 520 fresh textures across all 8 domains (`G01`–`G08`) + 12 complete `Top/Side/Front` multi-face blocks (`GA02`), 12 animated strips (`GA03`), 24 exotic-material & micro-composition 12× masters (`GA04`–`GA05`), 8 Mob Box-UV skins (`GA06`), and built 15-item user calibration board (`Q01`).
+- **New Reference (`references/multiface-anim-mobs-craft.md`):** Codified Shared Y-Strata Alignment for multi-face blocks, 4 canonical animation architectures, 3-Zone 16×16 micro-composition & hollow-cavity depth, and 12-color Mob Box-UV discipline (even at `128×128`).
+
 ## v3.0.1 (2026-12-15)
 - **User Aesthetic Profile Locked into `SKILL.md`:** Set default profile to soft/light color-integrated `Sel-Out` outlines (`Create goggles` / glass rim style), grounded restrained base palettes with deliberate vivid/neon accents where justified, and clean compact palettes (`8–15` colors) that scale adaptively (`16–28`) for genuinely complex multi-material assets.
 
