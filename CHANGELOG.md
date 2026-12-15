@@ -1,5 +1,8 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v3.0.1 (2026-12-15)
+- **User Aesthetic Profile Locked into `SKILL.md`:** Set default profile to soft/light color-integrated `Sel-Out` outlines (`Create goggles` / glass rim style), grounded restrained base palettes with deliberate vivid/neon accents where justified, and clean compact palettes (`8–15` colors) that scale adaptively (`16–28`) for genuinely complex multi-material assets.
+
 ## v3.0.0 (2026-12-15)
 - **Deep Craft Nuances Study (+441 fresh unseen assets; cumulative ~3,590+ visually studied textures & 408 12×–16× pixel-grid masters):** Visually studied 391 fresh textures across weapons/tools, armor/relics, food/potions/tech, and blocks (`N01`–`N04`), plus 50 new 12× masters with full sorted HSV color-ramp bars (`NA01`–`NA06`, `NA08`).
 - **New Reference (`references/craft-nuances-ramps-and-selout.md`):** Codified Color Ramp Rhythm & S-Curve Saturation (specular jump vs matte cap at `V=67–85%`), Diagonal Blade AA & `4–5 : 9–11` handle-to-head proportions, Selective Colored Outlines (`Sel-Out` + pale sky-blue glass rims), and Multi-Material `1 px` contact seams.

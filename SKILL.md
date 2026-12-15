@@ -33,7 +33,11 @@ Grounded in quantitative + visual pixel-anatomy analysis of **53,237 indexed tex
 
 ## Core Craft Laws (Always Enforce)
 
-1. **Compact, deliberate palette (H1):** Target **7–12 effective colors** on 16×16 (`< 35%` single-pixel orphans). Never use pure `#000000`; reserve `#FFFFFF` for 1–2 px glints.
+0. **Default Aesthetic Profile (unless user requests otherwise):**
+   - **Outlines:** Soft, light, color-integrated `Sel-Out` (`Create goggles` / sky-blue glass rim style — never heavy black borders).
+   - **Palette Temperament:** Grounded, cohesive, restrained base (`Create` / `GregTech Refreshed` / `Supplementaries`), using vivid/neon colors strictly as well-matched focal accents (cores, runes, potions, magic energy).
+   - **Adaptive Palette Size:** Clean & compact (`8–15` colors) by default; expand cleanly to `16–28` colors only when genuine multi-material complexity requires it.
+1. **Compact, deliberate palette (H1):** Target **7–12 effective colors** on simple 16×16 (`< 35%` single-pixel orphans). Never use pure `#000000`; reserve `#FFFFFF` for 1–2 px glints.
 2. **Block vs Item contrast split (H2):**
    - **Items:** High contrast (`125–160`), dark color-integrated outline (`+40..+65` darker than interior, lightened 1 step on top-left), clear top-left light (`TL−BR +12..+22`), compact detail-driven footprint (`7–13 px` for gems/food/small items).
    - **Blocks:** Calm contrast (`75–110`, except machine fronts `~120–135`), soft light (`TL−BR +2..+8`), invisible wrap seams on tiling blocks.
