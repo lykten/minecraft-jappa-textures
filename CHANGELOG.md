@@ -1,5 +1,8 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v2.6.1 (2026-12-15)
+- **User Calibration on Quality Filtering (`references/json-32x-and-quality-filter.md`):** Corrected overly strict raw `unique_colors` / `orphan_ratio` rejection — painterly/overlay-lit textures (`BetterEnd spawn_egg`, `Blood Magic upgradetome`) can have high raw RGB counts (`c=112–170`) while still possessing strong silhouette, volume, and readable lighting. Quality filtering now prioritizes form, volume, contrast, and perceptual palette clarity over raw exact-RGB counts.
+
 ## v2.6.0 (2026-12-15)
 - **JSON-Aware 32×32 Structural Audit (2,167 textures × 50,905 JSON models):** Proved **98.6%** of `32×32` mod PNGs are NOT 2D HD sprites (33.2% custom 3D parent models, 23.7% Entity/BE UVs, 16.9% CTM/Multiblock 2×2 tiles, 11.7% explicit 3D JSON model UVs with `elements > 0`, 13.2% unbound BE/overrides). Only **17 (0.8%)** are true 2D `32×32` items, and only **3** (`Malum *_huge` scythes via `malum:item/handheld_large`) are clean JAPPA pixel art (`13–16` colors).
 - **Dataset Quality Contrast (Good vs Weak) + 12× Book/Tome Blueprint + 5 Mod Craft Signatures:** Visually dissected high-craft vs noisy/flat/legacy dataset textures (4 objective red flags), extracted the exact `16×14` isometric Book/Tome pixel template across 12 masters (cumulative **~3,050+ visually studied textures & 315 pixel-grid masters**), and added `references/json-32x-and-quality-filter.md`.

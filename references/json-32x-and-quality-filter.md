@@ -25,14 +25,16 @@ Out of **2,167** `32×32` textures in the `research` split, **98.6% are NOT 2D H
 
 ---
 
-## 2. Dataset Quality Filter: Good vs Weak (What NOT to Imitate)
+## 2. Dataset Quality Filter: Good vs Weak (Nuanced, Visual-First)
 
-Uncurated mod datasets contain legacy, auto-generated, and noisy textures alongside masterworks. Reject or ignore any reference exhibiting these **4 Red Flags**:
+Uncurated mod datasets mix masterworks, painterly soft-shaded textures, and genuinely weak assets. **Never reject a texture solely for high raw `unique_colors` or `orphan_ratio`!** Artists using Multiply/Overlay lighting layers or subtle ±2–5 RGB painterly jitter (`BetterEnd spawn_egg`, `Blood Magic upgradetome`) often have `c=110–170` and `o=0.95+` while still having **good silhouette, clear volume (`ctr=130–140`), and readable lighting (`bias > +8`)**.
 
-1. **Color-bloat / Airbrush Noise:** `unique_colors > 60` AND `orphan_ratio > 0.70` (e.g., `c=150–229`, `o=0.90–0.99`) — reads as blurry downscaled noise, zero pixel-cluster intent.
-2. **Flat / Washed-Out Depth:** `global_contrast < 55` on solid blocks/items — reads as flat wallpaper or muddy fog.
-3. **Unshaded Wire / Muddy Greyscale Pillow-Shading:** `unique_colors <= 7` with high orphan scatter, or neutral-grey radial gradients with no hue-shift.
-4. **UV Fragments Masquerading as Blocks:** 16×16 or 32×32 block PNGs with empty transparent corners/quadrants.
+True **Red Flags** of weak textures (what NOT to imitate) are **visual/structural**, not raw color-count artifacts:
+
+1. **Flat / Washed-Out Depth:** `global_contrast < 50` on solid blocks/items (`betterend:quartz_lantern` `ctr=16`, `gregtechceu:metalsheet` `ctr=17`, `betterend:chorus_nylium` `ctr=24`) — reads as flat wallpaper or muddy fog with no form.
+2. **Unshaded Wire / Muddy Greyscale Pillow-Shading:** No directional lighting (`bias ≈ 0` or inverted) + neutral-grey radial gradients without hue-shift (`botania:red_string`, legacy programmer-art blobs).
+3. **Weak Form + Muddy Palette Together:** Even when silhouette/form is decent (like `upgradetome`), desaturated/muddy midtones without crisp hue-shifted highlights weaken the final read — fix the palette while keeping the strong silhouette!
+4. **UV Fragments Masquerading as Blocks:** 16×16 or 32×32 block PNGs with empty transparent corners/quadrants (parts of custom 3D JSON `elements`, not tileable cube faces).
 
 Prefer references matching these **4 High-Craft Hallmarks**:
 - `12–28` disciplined colors, `global_contrast` `110–200`, `orphan_ratio < 0.25`.
