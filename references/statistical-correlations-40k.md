@@ -4,17 +4,20 @@ Empirical laws mined across **40,067** non-utility `research` textures (`9,751` 
 
 ---
 
-## 1. The Universal "Goldilocks MCR" Constant (`local_contrast / global_contrast`)
+## 1. The Micro-Dynamics Ratio (`MCR = local_contrast / global_contrast`) — Surface Frequency Spectrum
 
-Across **all 12 top mods** (`Create 0.22`, `Malum 0.23`, `Ad Astra 0.23`, `Supplementaries 0.23`, `GregTechCEu 0.24`, `GregTech Refreshed 0.24`, `Vanilla 0.24`, `Oreganized 0.25`, `Modernity 0.25`, `Farmer's Delight 0.26`, `Ars Nouveau 0.28`) and **all 10 materials** (`0.23–0.28`), modern Minecraft pixel art converges to a single universal micro-dynamics ratio:
+**CRITICAL CALIBRATION:** `MCR` is **NOT a "Good vs Bad" quality score** — it is a **surface-type & detail-frequency spectrum**! Every band contains excellent textures when matched to the right artistic purpose:
 
-| `MCR = local / global` | Visual Regime (Verified on `C02`) | Diagnosis |
-|---|---|---|
-| **`< 0.12`** | **Flat / Plastic / Smooth Bands** | Too uniform, lacks tactile material dynamics |
-| **`0.16 – 0.28`** *(sweet spot `0.21–0.25`)* | **Living JAPPA+ Depth & Dynamics** | Crisp clusters, readable planes, alive without noise |
-| **`> 0.35`** | **Noisy / Eye-Straining Pixel-Soup** | Over-fragmented high-frequency static |
+| `MCR = local / global` | Surface Type & Artistic Role | Valid Exemplars (NOT "bad"!) | When it's a mistake |
+|---|---|---|---|
+| **`0.07 – 0.13`** | **Clean Sci-Fi / Soft-Shaded / Two-Zone** | `AE2` clean minimalist casings (subtle bevel shading + soft edge transitions), `Alex's Mobs phantom_sail` (high contrast between bone trim & soft-draped fabric with close indigo tones) | Only wrong if you want weathered/tactile metal or stone and accidentally paint a flat untextured fill |
+| **`0.16 – 0.28`** *(core median `0.22–0.26`)* | **Standard Living JAPPA+ (All 12 Top Mods)** | `Create`, `Malum`, `Ad Astra`, `Supplementaries`, `GregTech Refreshed`, `Vanilla`, `Farmer's Delight` — balanced 3–6 px clusters | — (default target for standard modded blocks & items) |
+| **`0.35 – 0.48`** | **Ornate Patterns, Fractures & Woven Energy** | `Botania azulejo` (ceramic mosaic), `BetterNether cincinnasite` (carved labyrinth), `blue_crying` (glowing cracks), `blaze_block` (woven glowing lattice) — high shading & intentional dithering | Only wrong if unintended high-frequency static/noise appears on a supposedly smooth metal/stone surface |
 
-**Actionable Rule:** When balancing a surface, target **`MCR ≈ 0.18–0.26`** — enough local step variation to feel alive and textured, never flat plastic (`< 0.12`) and never noisy soup (`> 0.35`).
+**Actionable Rule:** Choose your target `MCR` by **surface intent**:
+- Clean Sci-Fi / soft fabric → `0.08–0.13` (with clean bevel/fold shading!).
+- Standard JAPPA+ blocks, casings, items → `0.18–0.26`.
+- Ornate tiles, carved patterns, glowing fractures, woven lattices → `0.35–0.46`.
 
 ---
 

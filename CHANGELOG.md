@@ -1,5 +1,8 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v2.9.1 (2026-12-15)
+- **User Calibration on `MCR` Spectrum (`references/statistical-correlations-40k.md`):** Reframed `MCR` (`local_contrast / global_contrast`) from a naive "Good vs Bad" filter into a **3-tier Surface-Type & Detail-Frequency Spectrum**: `0.07–0.13` (Clean Sci-Fi like `AE2` & soft-draped two-zone materials like `phantom_sail`), `0.16–0.28` (standard living JAPPA+), and `0.35–0.48` (ornate mosaics, carved patterns, glowing fractures, woven lattices like `azulejo`, `cincinnasite`, `blue_crying`, `blaze_block`).
+
 ## v2.9.0 (2026-12-15)
 - **Large-Scale Correlation & Invariant Mining (`references/statistical-correlations-40k.md`):** Mined **40,067** non-utility `research` textures (`9,751` 16×16 items, `8,325` 16×16 tileable blocks, `1,144` multi-texture families).
 - **Universal Goldilocks `MCR` (`local_contrast / global_contrast`) Constant:** Proved all 12 top mods (`Create 0.22` → `Ars Nouveau 0.28`) and all 10 materials (`0.23–0.28`) converge to `MCR = 0.16–0.28` (`< 0.12` = flat/plastic, `> 0.35` = noisy pixel-soup), visually verified on `C02`.
