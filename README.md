@@ -4,6 +4,12 @@ An AI agent skill + zero-dependency Python pixel-art toolkit for drawing authent
 
 ## Showcase Examples
 
+### Latest Gold Standard Showcase (v3.3 — 16×16 Items & 9-Cuboid 3D JSON Model + `32×32` `1.00×` UV)
+| Cryo Resonator Core (`16×16`) | Chronicle of Frost (`16×16` Book) | Aether Condenser (3D JSON + `32×32` UV) |
+| :---: | :---: | :---: |
+| ![Cryo Resonator Core](examples/previews/cryo_resonator_core_preview.png) | ![Chronicle of Frost](examples/previews/chronicle_of_frost_preview.png) | ![Aether Condenser 3D](examples/previews/aether_condenser_3d_preview.png) |
+| [`cryo_resonator_core.png`](examples/cryo_resonator_core.png) | [`chronicle_of_frost.png`](examples/chronicle_of_frost.png) | [`aether_condenser.json`](examples/aether_condenser.json) · [`UV`](examples/aether_condenser_uv.png) |
+
 ### Items (Gems, Tools, Magic, Tech & Organic)
 ![Item Textures Showcase](examples/showcase_items.png)
 
