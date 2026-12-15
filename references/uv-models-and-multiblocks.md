@@ -31,6 +31,10 @@ Exemplars: `Ad Astra nasa_workbench` (`82%`), `Ad Astra oxygen_distributor` (`78
 Exemplars: `Alex's Mobs blood_sprayer`, `Ars Nouveau starbuncle_plush`, `Ars Nouveau drygmy_stone`.
 - Unfold each cuboid into a classic contiguous Box-UV cross (`U/D/N/S/E/W`) so organic shading, gradients, and stripes wrap seamlessly across edges.
 
+### Zero-Soup Law for Small 3D UV Islands (CRITICAL)
+- Because Minecraft's 3D engine already applies directional face shading (`up=1.0`, `south=0.86`, `east=0.70`), **never pack noisy alternating/checkerboard pixels onto narrow 2–6 px UV islands** (collars, rings, pipes, small glass chambers) — in 3D it multiplies into unreadable pixel-soup!
+- Use **smooth 2–3 tone horizontal/vertical bands** on narrow trims (`2 px` tall brass ring = 1 clean lit top row + 1 clean shaded bottom row) and **clear structural zones** on small glass chambers (dark empty air pocket + crisp liquid meniscus + 1 diagonal white specular streak).
+
 ### Technical Hygiene for JSON Models + UV PNGs
 - Declare `"texture_size": [W, H]` in the JSON model (`[32, 32]` or `[64, 64]`).
 - Place all UV island boundaries on **exact integer pixel coordinates** (in Minecraft JSON `0..16` UV space: `u = px * 16 / W`, `v = py * 16 / H`).

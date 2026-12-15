@@ -54,10 +54,14 @@ Verified at 12× pixel-grid across `Vanilla book`, `Alex's Caves cave_book`, `Ar
   - Left corner: `(0..1, 7..8)`
   - Right corner: `(14..15, 6..7)`
   - Front-bottom corner: `(6..7, 10..11)`
+- **Strict Parallel Isometric Edges Law (CRITICAL — prevents "burger/pastry" rounding!):**
+  - Opposite edges of the top cover **MUST be strictly parallel straight pixel staircases** (`2:1` slope on spine & bottom-right edge; `1:1` slope on top-right & bottom-left edge) with **4 sharp corners** — never round the front corner or bulge the pages downward!
+  - Top-left spine (`2:1`): `(1,6)→(3,5)→(5,4)→(7,3)→(9,2)→(10,1)`
+  - Top-right edge (`1:1`): `(10,1)→(11,2)→(12,3)→(13,4)→(14,5)→(15,6)`
+  - Bottom-right cover (`2:1`): `(6,11)→(8,10)→(10,9)→(12,8)→(14,7)→(15,6)`
+  - Bottom-left cover (`1:1`): `(1,6)→(2,7)→(3,8)→(4,9)→(5,10)→(6,11)`
 - **Pages V-Wedge (the #1 instant readability cue):**
-  - Sits *directly under* the top cover, tracing `(1, 9) → (6, 13) → (14, 8)`.
-  - **2–3 px vertical thickness**, painted in **bright cream/ivory (`V=83–100%`, `S=0–18%`)** with a 2-tone vertical/diagonal step.
-  - Must maintain **high value contrast** against the darker cover (`V=30–55%`).
+  - Sits *strictly parallel* 2 px beneath the bottom-left (shadowed cream) and bottom-right (bright cream `V=88–98%`) cover edges, meeting at a sharp V-tip at `(6..7, 12)`.
 - **Bottom Cover Lip:** `1 px` dark outline strictly *underneath* the pages along `(1, 11) → (6, 14) → (14, 9)` to sell 3D sandwich thickness.
 - **Details:** Spine ridge, gold corner clasps, diagonal strap, or hanging bookmark (`x=10..11, y=7..13`) layer *over* this exact silhouette without breaking the V-wedge of bright pages.
 

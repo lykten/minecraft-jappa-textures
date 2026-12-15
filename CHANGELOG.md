@@ -1,5 +1,10 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v2.7.1 (2026-12-15)
+- **Verified Iteration Laws from `exp008` v2 → v3:**
+  - Added **Strict Parallel Isometric Edges Law** to `references/json-32x-and-quality-filter.md` (`2:1` & `1:1` parallel cover edges prevent "burger/pastry" book rounding).
+  - Added **Zero-Soup Law for Small 3D UV Islands** to `references/uv-models-and-multiblocks.md` (smooth 2–3 tone bands on narrow 2–6 px 3D model trims + clear glass meniscus/specular zones instead of noisy alternating pixels).
+
 ## v2.7.0 (2026-12-15)
 - **3D JSON Models, UV Atlases & Multiblock / CTM Architecture (`references/uv-models-and-multiblocks.md`):** Analyzed **2,215** paired `(3D JSON model ↔ UV texture)` assets across `16×16` (1,844), `32×32` (199), and `64×64` (170), plus visually dissected 33 exact JSON UV-island overlay sheets (`UV01`–`UV03`) and 24 Compact CTM / Multiblock `32×32` 2×2 atlases (`UV04`).
 - **Key Laws Added:** Strict **`1.00×` texel parity** (`1 px = 1/16 block`) across all UV atlas sizes, Modular Per-Face Reuse (`48–82%` reuse + baked contact-shadow AO on `up` faces) vs Contiguous Box-UV Unfold, and the 4-quadrant Compact CTM `32×32` multiblock casing blueprint.
