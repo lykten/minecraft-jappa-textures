@@ -1,5 +1,9 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v2.8.0 (2026-12-15)
+- **Deep Study of Surface Depth, Material Dynamics & Exact Book Coordinates (`references/surface-depth-and-dynamics.md`):** Dissected 43 high-magnification (`12×–16×`) coordinate & UV sub-island masters (`DD01`–`DD04`) solving the Pendulum Trap (noisy pixel-soup vs flat plastic fills).
+- **4 Verified Laws Added:** Horizontal Cylindrical Sheen Sweeps on narrow `2–4 px` 3D UV trims (`Malum 11×3`, `AE2 7×4`, `Create 5×5`), Macro-Breakup + Gradient Bevels on living metal/stone (`Create brass_block`, `asurine_cut_polished`), Recessed-Frame vs Raised-Center hierarchy, and the exact `0..15` Sandwiched-Pages Book silhouette verified across 7/7 iconic books (`Vanilla`, `Supplementaries`, `Alex's Caves`, `Ars Nouveau`, `BetterEnd`).
+
 ## v2.7.1 (2026-12-15)
 - **Verified Iteration Laws from `exp008` v2 → v3:**
   - Added **Strict Parallel Isometric Edges Law** to `references/json-32x-and-quality-filter.md` (`2:1` & `1:1` parallel cover edges prevent "burger/pastry" book rounding).
