@@ -1,5 +1,8 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v3.2.2 (2026-12-16)
+- **Edge Continuity Law (`references/uv-models-and-multiblocks.md`):** Added mandatory `up ↔ side` 90° edge tone harmonization (±1 step max) for 3D model UV islands (pedestals, brass caps, crystal finials) and 4-corner geometric symmetry for 3×3 tileable decorative blocks, verified on `exp009` v4.
+
 ## v3.2.1 (2026-12-16)
 - **User Calibration from `exp009` Practice Review (`references/user-taste-calibration.md`):**
   - Slightly more **pastel, refined** blue/copper tones (`S` 10–15% softer than primary brights).

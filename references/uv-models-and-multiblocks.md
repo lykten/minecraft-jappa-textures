@@ -35,6 +35,11 @@ Exemplars: `Alex's Mobs blood_sprayer`, `Ars Nouveau starbuncle_plush`, `Ars Nou
 - Because Minecraft's 3D engine already applies directional face shading (`up=1.0`, `south=0.86`, `east=0.70`), **never pack noisy alternating/checkerboard pixels onto narrow 2–6 px UV islands** (collars, rings, pipes, small glass chambers) — in 3D it multiplies into unreadable pixel-soup!
 - Use **smooth 2–3 tone horizontal/vertical bands** on narrow trims (`2 px` tall brass ring = 1 clean lit top row + 1 clean shaded bottom row) and **clear structural zones** on small glass chambers (dark empty air pocket + crisp liquid meniscus + 1 diagonal white specular streak).
 
+### Edge Continuity Law (`up ↔ side` 3D Face Harmony — CRITICAL!)
+- When two faces of a 3D cuboid meet at a 90° edge (especially `up` meeting `south`/`east` on pedestals, brass caps, and small crystal finials), **boundary pixels on both faces MUST harmonize within ±1 value step** — never place a dark shadow corner pixel on `up` directly touching a bright highlight pixel on `side`!
+- Remember Minecraft already darkens `south` (`0.86×`) and `east` (`0.70×`) relative to `up` (`1.00×`), so matching the base tone across the shared edge automatically produces a crisp, natural 3D bevel without ugly seam breaks.
+- For **3×3 tileable decorative blocks**, keep corner brackets/accents **geometrically symmetric across all 4 corners** so 4-block intersections form clean uniform clasps instead of lopsided/crooked seams.
+
 ### Technical Hygiene for JSON Models + UV PNGs
 - Declare `"texture_size": [W, H]` in the JSON model (`[32, 32]` or `[64, 64]`).
 - Place all UV island boundaries on **exact integer pixel coordinates** (in Minecraft JSON `0..16` UV space: `u = px * 16 / W`, `v = py * 16 / H`).
