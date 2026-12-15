@@ -30,3 +30,13 @@ Confirmed across paired deltas (`GregTechCEu → GregTech Refreshed`, `Actually 
 2. **Eliminate pure `#000000`** (replace with deep color-shifted slate/indigo/plum).
 3. **Collapse pixel-confetti into cohesive clusters** (especially crushed ores, dusts, foliage, and small items).
 4. **Add 3D recessed depth** (outer bevel + `1 px` inner contact shadow AO + directional top-left specular).
+
+## 5. Additional Pixel-Exact Techniques (50-Master 12× Anatomy Study)
+- **Diagonal Brushed Steel (`Actually Additions 1.21`):** Split flat metal plates with a clean 45° diagonal value break (brighter top-left triangle, darker bottom-right) + `2×2` corner rivets.
+- **Warm-Orange → Magenta Inner Shadow (`Oritech`):** Shift warm bronze/orange frame shadows toward rich magenta-rose (`#C22C5B`) before dropping to dark steel — never muddy orange with grey.
+- **2-Pixel Razor Blade (`GregTech Refreshed`, `Oreganized`):** On 16×16 swords/axes, `1 px` bright cutting edge directly beside `1 px` darker spine reads as crisp forged metal in as few as 7 colors.
+- **Wood Planks (`Team Abnormals`):** 4 equal `4 px` courses, soft `1 px` seams broken subtly at vertical joints, only 3 close tones in `2–5 px` horizontal grain streaks.
+- **Ore Vein Embedding (`Oreganized`):** Cradle the bottom-right of every `2–3 px` metallic ore cluster with a `1 px` cool transition rim so veins sit *inside* the rock rather than pasted on top.
+- **Glowing Rune on Dark Stone (`Malum`):** Keep the dark stone tablet in 5 very close plum-charcoal tones (zero `#000000`) so a 3-color `1 px` fiery/cyan glyph pops cleanly.
+- **Bottle & Label Cylinder (`Let's Do`):** `6 px` vertical cylinder with a `1 px` vertical glass highlight at `x = left+1` and a `2 px` horizontal label darkening 1 step at its left/right edges.
+- **Soft Top-Edge Outline (`Farmer's Delight`, `Naturalist`, `Thaum Pack`):** On soft food, eggs, and antique-gold goggles, omit dark outline pixels along the lit top-left edge — let the midtone/highlight form the silhouette and darken only toward the bottom-right.

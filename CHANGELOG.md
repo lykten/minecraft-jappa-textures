@@ -1,5 +1,9 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v2.2.0 (2026-12-15)
+- **50-Master 12× Pixel-Grid Anatomy Library:** Expanded pixel-by-pixel 12× study with 34 new masters across weapons/tools, armor, food/bottles, machine fronts, natural blocks, and organic/magic items (50 total 12× dissected masters).
+- **Expanded `references/pixel-craft-laws.md`:** Added 8 concrete pixel-exact techniques (diagonal brushed steel, warm-orange→magenta inner shadow, 2-px razor blade bevel, ore vein transition rim, plank grain discipline, glowing rune contrast, bottle/label cylinder, soft top-edge outline on food/eggs).
+
 ## v2.1.0 (2026-12-15)
 - **500-Texture Deep Visual Study + 16 Pixel-by-Pixel 12× Masters:** Visually studied 500 diverse 16×16 research textures across 10 thematic categories (tools/weapons, armor, food/drinks, plants/nature, machines/casings, tech components, magic artifacts, minerals/ingots/gems, wood/stone/decor, organic/Biomancy) plus 16 iconic 12× pixel-grid masters.
 - **New Reference (`references/category-anatomy-500.md`):** Concrete silhouette, outline, perspective, and shading recipes per category (no dark top-left outline on soft food, 3/4 iso tech & ingots, curved modded tool handles, 3 machine architectures, organic muscle/fold ribbons).
