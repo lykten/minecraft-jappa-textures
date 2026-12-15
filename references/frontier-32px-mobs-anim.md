@@ -18,7 +18,7 @@ Distilled from visual inspection of **+569 assets** (`449` specialized 16×16 + 
 - Use clean color-blocking per anatomical region (ears, snout, belly, paws) and **never let a 1 px stripe run straight across a cube fold** without breaking/offsetting it.
 
 ## 4. Specialized 16×16 Item & Block Recipes (72 Pixel-Grid Masters)
-- **Books & Grimoires (`Alex's Caves`, `Modernity`):** 3/4 tilted diamond (`14×14`), warm leather cover + `2 px` cream page-block along bottom edges + diagonal gold clasp/strap.
+- **Books & Grimoires (`Alex's Caves`, `Ars Nouveau`, `Thaum Pack`, `Modernity`):** **NEVER a stiff 45° flat diamond!** Use a **2:1 isometric front-corner view** (`14×14`, top edge sloping 2 px right / 1 px up), rich 4-step diagonal leather shading across the cover, protruding `2×2` gold corner clasps (top/left/right), a **V-shaped cream page wedge** along both bottom edges (brighter left, shaded right) with `1 px` dark overhang shadow + `1 px` dark back-cover rim below, and an asymmetric hanging bookmark ribbon.
 - **Rings & Amulets (`Actually Additions`, `Eidolon`, `Malum`):** Tilted elliptical band (`11×11`) with a `3–4 px` gem at `10–11 o'clock`; amulets suspend a compact pendant from a `1 px` curved chain loop.
 - **Bows & Crossbows (`Thaum Pack`, `Modernity`):** Curved `2 px` limb (darker outer back, lighter inner belly) + `1 px` taut diagonal string + 45° nocked arrow.
 - **Windows, Doors & Lamps (`Create`, `Let's Do`, `Galosphere`):** Transparent glass cutouts use a `1 px` pale-blue inner border + `1–2 px` diagonal `/` specular streaks; radiant lamps glow outward from a bright central cross into a `1 px` dark-framed outer rim.
