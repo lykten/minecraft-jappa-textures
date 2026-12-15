@@ -1,5 +1,9 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v2.3.0 (2026-12-15)
+- **Mega Visual & Pixel-Grid Study (~1,870 textures + 159 pixel-grid masters):** Visually studied 1,186 additional high-craft textures across 15 mega-sheets (`M01`–`M15`) and dissected 109 new pixel-grid masters (`P01`–`P10`).
+- **New Reference (`references/master-craft-secrets.md`):** Distilled the exact AAA modded craft gap — silhouette storytelling (flamberge blades, custom decanters, neck ribbons, overflowing foam), 2–3 material richness (`11–16` colors), deep 5–8 vein ore carving, and cross-temperature color drama.
+
 ## v2.2.0 (2026-12-15)
 - **50-Master 12× Pixel-Grid Anatomy Library:** Expanded pixel-by-pixel 12× study with 34 new masters across weapons/tools, armor, food/bottles, machine fronts, natural blocks, and organic/magic items (50 total 12× dissected masters).
 - **Expanded `references/pixel-craft-laws.md`:** Added 8 concrete pixel-exact techniques (diagonal brushed steel, warm-orange→magenta inner shadow, 2-px razor blade bevel, ore vein transition rim, plank grain discipline, glowing rune contrast, bottle/label cylinder, soft top-edge outline on food/eggs).

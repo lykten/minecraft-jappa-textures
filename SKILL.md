@@ -15,6 +15,7 @@ Grounded in quantitative + visual pixel-anatomy analysis of **53,237 indexed tex
 
 ## Reference Routing (Progressive Disclosure — load only what you need)
 
+- **AAA modded craft secrets (1,870+ textures & 159 pixel-grid masters):** [master-craft-secrets.md](./references/master-craft-secrets.md)
 - **Category silhouette, outline & shading recipes (500-texture visual study):** [category-anatomy-500.md](./references/category-anatomy-500.md)
 - **Pixel-level craft & anti-programmer-art laws:** [pixel-craft-laws.md](./references/pixel-craft-laws.md)
 - **Empirical rules H1–H6 (measured ranges & holdout validation):** [empirical-rules.md](./references/empirical-rules.md)
