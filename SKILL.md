@@ -15,6 +15,7 @@ Grounded in quantitative + visual pixel-anatomy analysis of **53,237 indexed tex
 
 ## Reference Routing (Progressive Disclosure — load only what you need)
 
+- **3D JSON Models, UV Atlases (16×/32×/64×) & Multiblock / CTM 2×2 Architecture (2,215 paired models):** [uv-models-and-multiblocks.md](./references/uv-models-and-multiblocks.md)
 - **JSON-aware 32×32 taxonomy, Good-vs-Weak quality filter, 16×16 Book blueprint & Mod signatures:** [json-32x-and-quality-filter.md](./references/json-32x-and-quality-filter.md)
 - **Micro-shading & exact HSV material physics (3,050+ textures & 315 pixel-grid masters):** [micro-shading-physics.md](./references/micro-shading-physics.md)
 - **AAA modded craft secrets:** [master-craft-secrets.md](./references/master-craft-secrets.md)

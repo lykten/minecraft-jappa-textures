@@ -1,5 +1,9 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v2.7.0 (2026-12-15)
+- **3D JSON Models, UV Atlases & Multiblock / CTM Architecture (`references/uv-models-and-multiblocks.md`):** Analyzed **2,215** paired `(3D JSON model ↔ UV texture)` assets across `16×16` (1,844), `32×32` (199), and `64×64` (170), plus visually dissected 33 exact JSON UV-island overlay sheets (`UV01`–`UV03`) and 24 Compact CTM / Multiblock `32×32` 2×2 atlases (`UV04`).
+- **Key Laws Added:** Strict **`1.00×` texel parity** (`1 px = 1/16 block`) across all UV atlas sizes, Modular Per-Face Reuse (`48–82%` reuse + baked contact-shadow AO on `up` faces) vs Contiguous Box-UV Unfold, and the 4-quadrant Compact CTM `32×32` multiblock casing blueprint.
+
 ## v2.6.1 (2026-12-15)
 - **User Calibration on Quality Filtering (`references/json-32x-and-quality-filter.md`):** Corrected overly strict raw `unique_colors` / `orphan_ratio` rejection — painterly/overlay-lit textures (`BetterEnd spawn_egg`, `Blood Magic upgradetome`) can have high raw RGB counts (`c=112–170`) while still possessing strong silhouette, volume, and readable lighting. Quality filtering now prioritizes form, volume, contrast, and perceptual palette clarity over raw exact-RGB counts.
 
