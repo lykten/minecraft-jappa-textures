@@ -1,5 +1,8 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v3.7.0 (2026-12-16)
+- **Q03 Calibration Integrated (41 User-Rated Textures Total in `references/user-taste-calibration.md`):** Completed the 13-category 10/10 North Star benchmark — adding `Ad Astra water_pump` (asymmetric 5-cuboid 3D JSON + `64×64` UV model benchmark), `Thaum Pack paving_stone_barrier` (`3×3` CTM multiblock benchmark), `AE2 nether_quartz_axe` (weapons/tools), `Malum malignant_stronghold_chestplate`, `Create netherite_diving_helmet`, `Alex's Mobs roadrunner_boots`, and `Ars Nouveau ring_of_lesser_discount`.
+
 ## v3.6.0 (2026-12-16)
 - **Wave 5 Mega-Deep Study (+554 fresh unseen assets; cumulative ~4,720+ visually studied textures & 487+ pixel-grid masters):** Visually studied 507 fresh textures across pastel/noble blocks, isometric tech tablets/cores, clean organic/food, machines, Hue-shifted weapons/armor, and flora (`W01`–`W06`), plus 47 new 12× full-ramp / `3×3` masters (`WA01`–`WA04`).
 - **Added Wave 5 Craft Laws (`references/craft-nuances-ramps-and-selout.md`):** Asymmetric pastel brick breakup (`7+9`/`6+10` + soft mortar), isometric flat-with-thickness tech cards (`2 px` darkened underside lip + aligned diagonal pins), cool-lavender ceramic bowls to make warm food pop, and chromatic blade shadows (`|ΔH| = 33°–46°`).

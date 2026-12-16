@@ -1,6 +1,6 @@
-# User-Calibrated Aesthetic Gold Standard (Q01 + Q02 — 27-Texture Calibration)
+# User-Calibrated Aesthetic Gold Standard (Q01 + Q02 + Q03 — 41-Texture Calibration)
 
-Direct visual calibration from the user rating **27 diverse dataset textures** (`Q01 #01..#15` + `Q02 #01..#12`). Treat these **7 10/10 North Star exemplars** across every major category as the default standard for color harmony, form clarity, 3×3 tiling, and shading polish.
+Direct visual calibration from the user rating **41 diverse dataset textures** (`Q01 #01..#15` + `Q02 #01..#12` + `Q03 #01..#14`). Treat these **13 10/10 North Star exemplars** across every major category as the default standard for color harmony, form clarity, 3×3 tiling, 3D UV models, and shading polish.
 
 ---
 
@@ -13,10 +13,16 @@ Direct visual calibration from the user rating **27 diverse dataset textures** (
 | **Iso Flat Object w/ Thickness** | `Q02 #08` `AE2: processing_pattern` | `c=14`, `gC=177`, `MCR=0.27` | **Ideal isometric rectangle with 3D thickness** (benchmark for tablets, patterns, books!), clean colors, crisp bevel shadows & subtle accents |
 | **3×3 Metal Block** | `Q02 #01` `Create: zinc_block` & `Q02 #02` `Ad Astra: 3` | `c=7–9`, `gC=122–137`, `MCR=0.14–0.20` | Crisp vertical/horizontal metallic sheen, clean shadow hue, 4-block corners fusing into unified architectural studs in `3×3` |
 | **3×3 Pastel Bricks/Stone** | `Q02 #04` `Galosphere: pastel_pink_salt_bricks` | `c=8`, `gC=101`, `MCR=0.26` | Refined pastel palette, varied organic brick breakup, zero harsh seams in `3×3` |
+| **3×3 CTM Multiblock** | `Q03 #10` `Thaum Pack: paving_stone_barrier` | `32×32`, `c=14` | Muted warm plum-slate carved stone, rich interior texture (NOT flat single-color like `plascrete`), refined outer perimeter frame |
+| **3D JSON Model + UV** | `Q03 #14` `Ad Astra: water_pump` | `64×64`, `el=5`, `c=28` | **Ideal 3D block benchmark:** asymmetric 5-cuboid silhouette (warm copper-ribbed housing + cool steel pump front + recessed glass gauge), crisp rich shading & pattern detail |
+| **Weapons & Tools** | `Q03 #01` `AE2: nether_quartz_axe` | `c=17`, `gC=202`, `MCR=0.25` | Ideal silhouette, clean quartz-ivory + steel + warm wood handle harmony, razor-clean shading |
+| **Armor (Chestplate)** | `Q03 #03` `Malum: malignant_stronghold_chestplate` | `c=15`, `gC=222`, `MCR=0.21` | Proof that purple works when it's **noble plum-lavender + bone/silver sculpted relief** (never flat cheap magenta!) |
+| **Armor (Helmet / Boots)** | `Q03 #04` `Create: netherite_diving_helmet` & `Q03 #05` `roadrunner_boots` | `c=14–16`, `gC=154–174` | Expressive silhouettes (glowing visor / winged boots), clean material contrast & tactile shading |
+| **Jewelry / Ring** | `Q03 #06` `Ars Nouveau: ring_of_lesser_discount` | `c=15`, `gC=154`, `MCR=0.42` | Clean teal metal band + crisp gem focal point, refined color pairing |
 | **Complex Multi-Part Food** | `Q02 #11` `Farmer's Delight: noodle_soup` | `c=21`, `gC=220`, `MCR=0.22` | Rich multi-ingredient composition (`21` colors justified by complexity), appetizing colors & clear silhouette |
 | **Organic / Drop** | `Q02 #12` `Galosphere: preserved_flesh` | `c=14`, `gC=136`, `MCR=0.25` | Pastel salmon-terracotta + soft mint-green harmony, rich readable organic pattern, zero muddy brown |
 
-### Target Numbers & Hard Bans (27-Texture Consensus)
+### Target Numbers & Hard Bans (41-Texture Consensus)
 - **Colors:** `12–16` clean purposeful tones by default; `7–9` is great for clean metal/stone blocks (`zinc_block`, `pastel_pink_salt_bricks`); `18–22` is great for genuinely complex multi-ingredient items (`noodle_soup`).
 - **Pastel / Noble Refinement:** Lean slightly **pastel and airy** on blues, pinks, coppers, and organics — keeps palettes refined and harmonious.
 - **Avoid (Repeated User Rejections):**
