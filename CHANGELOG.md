@@ -1,5 +1,9 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v3.6.0 (2026-12-16)
+- **Wave 5 Mega-Deep Study (+554 fresh unseen assets; cumulative ~4,720+ visually studied textures & 487+ pixel-grid masters):** Visually studied 507 fresh textures across pastel/noble blocks, isometric tech tablets/cores, clean organic/food, machines, Hue-shifted weapons/armor, and flora (`W01`–`W06`), plus 47 new 12× full-ramp / `3×3` masters (`WA01`–`WA04`).
+- **Added Wave 5 Craft Laws (`references/craft-nuances-ramps-and-selout.md`):** Asymmetric pastel brick breakup (`7+9`/`6+10` + soft mortar), isometric flat-with-thickness tech cards (`2 px` darkened underside lip + aligned diagonal pins), cool-lavender ceramic bowls to make warm food pop, and chromatic blade shadows (`|ΔH| = 33°–46°`).
+
 ## v3.5.0 (2026-12-16)
 - **Q02 Calibration Integrated (27 User-Rated Textures Total in `references/user-taste-calibration.md`):** Expanded the 10/10 North Star table across all 7 major categories — adding `AE2 processing_pattern` (isometric flat object with thickness), `Create zinc_block` & `Ad Astra 3` (`3×3` metal blocks), `Galosphere pastel_pink_salt_bricks` (`3×3` pastel bricks), `Farmer's Delight noodle_soup` (complex 21-color food), and `Galosphere preserved_flesh` (pastel organic). Confirmed bans on muddy beige runes, neon-pink/clashing-red inserts, and heavy small-surface dithering.
 
