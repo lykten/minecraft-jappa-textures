@@ -41,3 +41,18 @@ Direct visual calibration from the user rating **41 diverse dataset textures** (
   - 3D-shaded louver slats (`bright top edge + dark recessed groove`), never single flat lines.
   - Modular bolted deck plates (`3–4 px` bays with corner bolts & recessed seams) on base plinths — never noisy 1-px zebra stripes.
 - **Pure Material Harmony & Lifted Shadows:** Keep distinct material volumes cohesive (avoid awkward cross-material stripes/caps that break silhouette readability, e.g. blue steel straps chopping up a pastel brass boiler) and keep deep recesses luminous & Hue-shifted (`#334570` cobalt-indigo for steel, `#9E4F32` warm terracotta for brass — zero muddy charcoal/brown).
+
+## 7. Anti-Linear-Gradient & 3D-Safe Chroma Law (`exp014` Root-Cause Fix)
+- **NEVER Paint Robotic Diagonal Linear Gradients (`wTTt / TTtx / Tttx` or `4321 / 3210`) on Small Faces or Crystals:**
+  - A 1-px diagonal staircase gradient looks mechanical, flat, and amateurish.
+  - **Crystals / Gems:** Paint **crisp bright facet edges + deep chromatic interior core + bottom-right internal refraction bounce** (proving translucency), with a wide Hue sweep (`ΔH ≥ 50°–65°`, e.g. mint `H170° → cyan H192° → sapphire H215° → royal indigo H238°`).
+  - **Stone / Metal Faces:** Separate a crisp `1 px` lit bevel edge from a **clustered midtone plane** broken by intentional architectural marks (seams, bevel notches, micro-chips, specular streaks) — never fill a square with a diagonal ramp.
+- **3D-Safe Highlight Chroma (No Dead Grey under `0.74×` Shading):** On 3D model side faces, avoid desaturated near-white (`S < 15%`), which turns into flat dead grey when darkened by Minecraft's directional `0.70–0.86×` face shading. Keep side-face highlights chromatic (`S = 22–38%`).
+- **MANDATORY Programmatic Soft Hue-Shift Ramps (NEVER Hand-Guess HEX):** Always compute every material ramp via exact HSV interpolation (`colorsys.hsv_to_rgb`) with **wide-spectrum per-step Hue travel (`55°–92°` across neighboring color families!)** and **luminous pastel saturation** (`S_light = 20–26%` → `S_dark = 52–64%`, lifted `V_dark = 44–64%`) so depth comes from **chromatic Hue richness rather than dark grey/brown value drops**:
+  - **Wide-Spectrum Pastel Steel (`64°`):** Violet-indigo `H252° S52 V46` → Periwinkle `H226°` → Sky `H214°` → Ice-cyan `H188° S20 V96`.
+  - **Wide-Spectrum Pastel Rose-Gold / Brass (`64°`):** Dusty rose-berry `H352° S56 V64` → Coral `H8°` → Apricot-gold `H24°–40°` → Butter-ivory `H56° S26 V100`.
+  - **Wide-Spectrum Pastel Emerald-Aqua (`92°`):** Royal indigo `H228° S60 V52` → Teal `H205°` → Turquoise `H182°` → Mint `H159°` → Ice-lime `H136° S26 V99`.
+- **Structured Relief Without Flattening (`exp014` `v5` vs `v6`/`v7` Calibration):**
+  - **NEVER flatten stone/metal into uniform solid strips (`222222`, `333333`)** — that kills all 3D volume and makes blocks look like flat plastic (`v7` failure!).
+  - **NEVER scatter random unmotivated pixels (`v6` failure!).**
+  - **GOOD (`v5` baseline):** Build real physical depth with **clear repeating sculptural relief** (crisp Hue-shifted shadow grooves `k/0` + bright directional catch-lights `4/3` framing each carved block, flute, and overhang) and soft, clean per-step Hue-shifted ramps (`stone H285°→H222°`, `gold H52°→H12°`, `crystal H168°→H236°`).

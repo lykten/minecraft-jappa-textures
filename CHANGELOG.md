@@ -1,5 +1,20 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v3.15.0 (2026-12-16)
+- **Approved `exp014` 3D Model Trio Added (`examples/` & `README.md`):**
+  - `arcane_pedestal` (`v5`, `32×32` `1.00×` UV, `9` cuboids w/ `45°` rotated crystal): noble lilac→indigo stone (`H285°→H222°`), pastel gold (`H52°→H12°`), faceted aqua-sapphire crystal (`H168°→H236°`).
+  - `brass_lantern` (`v5`, `32×32` `1.00×` UV, `10` cuboids) & `alchemical_alembic` (`v5`, `64×64` `1.00×` UV, `7` cuboids): smooth 1-step sky-cobalt steel seams (`H230°→H204°`), warm honey-gold pastel metallic brass, and `64°` Hue-shifted emerald elixir (`H216°→H152°`).
+- **Anti-Linear-Gradient, 3D-Safe Chroma & Programmatic HSV Laws (`references/user-taste-calibration.md`):** Codified mandatory programmatic per-step Hue-shifting (`colorsys.hsv_to_rgb`), `S ≥ 20–26%` highlight chroma on 3D side faces (preventing dead grey under `0.74×` shading), faceted crystal shading over diagonal linear gradients, and structured relief without flattening (`v5` vs `v6`/`v7`).
+
+## v3.14.0 (2026-12-16)
+- **Wave 12 Deep Study Integrated (`references/hsv-domains-and-3d-relief.md`):** Analyzed **476 `research` assets** + **24 `12×` masters** + **7 rotation-aware 3D prop models** (`W12_01..W12_03`) across Doors/Trapdoors/Grates (`n=226`), Lanterns/Chains/Pipes (`n=250`), and 3D Functional Props (`Create peculiar_bell`, `Create copper pipe`, `Supplementaries faucet`). Codified 6-color cylindrical pipe sheen, `4×4` open grate rhythms, `1 px` cutout bevel frames, and single-`16×16`-UV 10-cuboid prop packing.
+
+## v3.13.0 (2026-12-16)
+- **Wave 11 Deep Study Integrated (`references/form-and-silhouette-blueprints.md`):** Analyzed **36 `12×` coordinate-grid masters** (`W11_01..W11_03`) + **672 `research` assets** across Weapons/Tools (`n=250`), Magic Artifacts/Rings (`n=172`), and Carved/Gilded `3×3` Blocks (`n=250`). Added exact 3/4 ring blueprints, diagonal blade spine/crescent rules, 5% gilded-inlay masonry (`Ars Nouveau`), `70°` crimson-to-ivory thermal ramps (`Ad Astra`), and cross-tile diamond lattice glass (`Quark`).
+
+## v3.12.0 (2026-12-16)
+- **Wave 10 16×16 Form & Silhouette Blueprints (`references/form-and-silhouette-blueprints.md`):** Analyzed **36 `0..F` coordinate-grid masters** (`W10_01..W10_03`) + **800 `research` items** (`bbox_med = 14×14`, `fill = 46.1%`). Codified light top-left outlines (never choking small items in dark borders), monotonic pixel curves, strict `2:1` isometric stairs, and exact multi-part silhouette ratios for pastries/pies/bowls, bottles/flasks, and 3/4 tech modules.
+
 ## v3.11.0 (2026-12-16)
 - **Approved `exp011` Multi-Face & Animated Block Showcase (`examples/` & `README.md`):**
   - `aetherial_kiln` (`v3` `Top/Side/Front/Front_On` + 3D preview): 100% shared palette, aligned Y-strata brass cap, evenly-stepped chromatic midtones (`V38%→98%` steel, `V56%→100%` brass), and `1 px` warm bezel glow spill.

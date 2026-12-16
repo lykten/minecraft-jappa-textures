@@ -4,7 +4,13 @@ An AI agent skill + zero-dependency Python pixel-art toolkit for drawing authent
 
 ## Showcase Examples
 
-### Latest v3.11 Showcase (Multi-Face Machine w/ Glow Spill & Live 3D Animated Block)
+### Latest v3.15 Showcase (3 Original 3D JSON Models + `1.00×` UV Atlases & Rotation Support)
+| Arcane Astrolabe Pedestal (`32×32` UV, `45°` Crystal) | Brass Steam Lantern Stand (`32×32` UV, `10` Cuboids) | Alchemical Alembic Rig (`64×64` UV, Twin-Vessel) |
+| :---: | :---: | :---: |
+| ![Arcane Pedestal 3D](examples/previews/arcane_pedestal_3d_preview.png) | ![Brass Lantern 3D](examples/previews/brass_lantern_3d_preview.png) | ![Alchemical Alembic 3D](examples/previews/alchemical_alembic_3d_preview.png) |
+| [`arcane_pedestal.json`](examples/arcane_pedestal.json) · [`UV`](examples/arcane_pedestal_uv.png) | [`brass_lantern.json`](examples/brass_lantern.json) · [`UV`](examples/brass_lantern_uv.png) | [`alchemical_alembic.json`](examples/alchemical_alembic.json) · [`UV`](examples/alchemical_alembic_uv.png) |
+
+### v3.11 Showcase (Multi-Face Machine w/ Glow Spill & Live 3D Animated Block)
 | Aetherial Kiln (`Top / Side / Front Off & On` + `1 px` Glow Spill) | Runic Prism Relay (8-Frame `.mcmeta` Animated 3D Block) |
 | :---: | :---: |
 | ![Aetherial Kiln 3D](examples/previews/aetherial_kiln_3d_preview.png) | ![Runic Prism Relay 3D GIF](examples/previews/runic_prism_relay_3d.gif) |

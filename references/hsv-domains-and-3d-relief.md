@@ -36,3 +36,12 @@ Distilled from **700 fresh unseen `research` textures**, **72 pixel-grid `12×` 
 - **3D JSON Models (`22` paired rotation-aware models):**
   - **Ultra-compact palettes even at `64×64`:** `Oritech accelerator_controller` (`20` cuboids, `64×64` UV) uses only **17 colors** across 4 clear roles; `Farmer's Delight cooking_pot` (`16×16`) uses **7 colors**.
   - **Pattern follows 3D geometry:** filigree hugs 3D petal edges (`Ars Nouveau agronomic_sourcelink`), pie crust lattice & 4-layer side slice reinforce box depth (`Let's Do apple_pie`), and shared compact UV islands enforce strict `1.00×` texel parity (`1 px = 1/16 block`).
+
+## 5. Wave 12 Functional Props, Cutouts & 3D Pipes (`n = 476` + `7` 3D Prop Models)
+- **Doors, Trapdoors & Grates (`W12_01`, `n=226`, `c=10 med`, `MCR=0.24`):**
+  - Frame every transparent cutout with a `1 px` inner recessed bevel (`Create brass_door_top`, `Team Abnormals wisteria_trapdoor` `c=9` with `2×8 px` vertical louver slots and lifted pastel wood `V47–92%`).
+  - Open grates (`weathered_copper_grate`, `c=8`, `opq=69%`) use a clean `4×4` repeating modular grid so `2×2` and `3×3` walls stay crisp.
+- **6-Color Cylindrical Pipes (`W12_02 #10/#12 Ad Astra`, `W12_03 #03 Create`):**
+  - Only **6–11 colors** needed! Build pipes with `2 px` flared end-flanges + `1 px` neck contact shadow + a **vertical/horizontal cylindrical sheen offset to `1/3` from the lit edge** (`Ad Astra desh_fluid_pipe` `H343° V40 → H047° V94`; `Create copper pipe` `32×32, c=11, el=3`).
+- **Compact Multi-Cuboid 3D Props (`W12_03`):**
+  - Even 10-cuboid rotated props (`Supplementaries faucet`, `el=10 [ROT]`) pack cleanly onto a **single `16×16` UV (`c=14`)**; ornate 7-cuboid brass props (`Create peculiar_bell`, `32×32`) hold strict **18-color** discipline.
