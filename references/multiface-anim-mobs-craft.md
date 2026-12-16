@@ -36,3 +36,22 @@ Observed on `Naturalist rhino` (`128×128`, **`c=12`**!), `Naturalist baby` (`64
 
 - **12-Color Discipline Scales to 128×128:** Even on huge `64×64` and `128×128` mob skins, top mod artists use only **10–14 total colors**!
 - **Broad Value Zones over Noise:** Shade top-to-bottom (warm sunlit back → cool shadowed belly), draw skin folds/fur tufts with clean 1–2 px stepped lines, and keep eyes crisp (`1 px` sclera + `1 px` dark pupil).
+
+## 5. Wave 8 Empirical Verification (`n = 400` Mobs + `n = 295` Animations)
+- **Mob Box-UV `MCR` Floor (`0.06–0.15`, half of blocks):** Across 400 entity skins (`32×32` to `128×128`), median palette is only **19 colors** (`Alex's Mobs warped_toad 128×128` uses **17 colors, `MCR=0.07`**; `Let's Do water_buffalo 128×128` uses **15 colors, `MCR=0.10`**). Smooth large color zones prevent motion shimmer in 3D, concentrating sharp contrast strictly on eyes, claws, and bold `2–3 px` markings (`Alex's Mobs tiger_angry`, `Alex's Caves vallumraptor`).
+- **Surgical Animation Economy (`5.1%` pixel change/frame across 295 `.mcmeta` assets):**
+  - Keep **~90–95% of the frame rock-solid** (metallic casing, glass dome, brick grate, stone border) and animate only the **3–13%** focal core (LED travel bars in `GregTechCEu`, pulsing embers in `Let's Do brick_stove_top_on`, spinning clockwork core in `Thaum Pack mind_clockwork`).
+  - Median strip length = **8 frames** (`4–8` keyframes); **43.4%** use `"interpolate": true` in `.png.mcmeta` for smooth glow/pulse without hand-drawing 32 frames.
+- **User Calibration Correction on `W8_03` (`Create` / `Actually Additions Modern` vs `Modernity`):** Never assume a "modernization" pack is newer or better than a modern 1.20+ mod!
+  - `Create rose_quartz` (`c=8, dH=54°`, sculpted faceted planes) beats `Modernity`'s vanilla-quartz silhouette recolor (`c=6, dH=33°`).
+  - `Actually Additions Modern` (1.20.1) `block_misc_ore_bla` has real JAPPA+ layered stone depth & shaded veins, beating `Modernity`'s older 1.12-era flat grey stone + flat black stripes (`c=15`). **Never use raw low color count alone as a proxy for better shading!**
+
+## 6. Wave 9 Empirical Verification (`109` Multi-Face Sets, `667` Glow Pairs, `181` 3D Armor Layers)
+- **Multi-Face Blocks & Machines (`W9_01`, `109` complete `Top/Side/Front` sets):**
+  - **70% Palette Sharing Law (`med = 70.0%`, up to `87%` on `AE2 io_port`):** Share at least 70% of exact colors across `Top`, `Side`, and `Front`.
+  - **Continuous Y-Strata & Corner Rim Wrap:** Align horizontal bands (upper cap/bevel, mid bay, lower plinth) on identical Y-rows across `Front` & `Side` (`Create smart_observer` brass cap wraps seamlessly onto the upper `4 px` collar of `Front/Side`; `AE2` outer white bezel wraps into the `1 px` top edge of sides).
+- **Emissive & Active Glow States (`W9_02`, `667` `Off ↔ On` pairs):**
+  - **Focal Glow Budget = `9%–20%` (`med = 17.2%`):** Keep `80%+` of the machine grounded so the active core pops (`Ad Astra coal_generator 18%`, `AE2 vibration_chamber 12%`, `Alex's Caves abyssmarine 13%`).
+  - **Core + `1 px` Spill Physics (`V85 = 89%`, `S = 60%`):** Bright pastel/white hot core (`V95–100%`) + `1 px` colored light spill onto the immediately adjacent frame bevel (`Ad Astra coal_generator_on`).
+- **Wearable 3D Armor Layers (`W9_03`, `181` `64×32` sheets):**
+  - Compact palettes (`med = 9`, ornate `15–20`) and smooth limb readability (`MCR 0.10–0.20` on top sets like `Galosphere sterling`, `Create netherite_diving`, `Alex's Mobs centipede_leggings`): anchor visual interest on waistbelt buckles, visor slits, shoulder trim, and clean 2-material contrast.

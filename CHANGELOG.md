@@ -1,5 +1,13 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v3.10.0 (2026-12-16)
+- **Wave 9 Deep Study Integrated (`references/multiface-anim-mobs-craft.md`):** Analyzed **109 complete `Top/Side/Front` multi-face sets** (70% median cross-face palette sharing + seamless Y-strata & corner cap wrap), **667 `Off ↔ On` emissive/active glow pairs** (17.2% median glow budget, `V85=89%`, `S=60%`, `1 px` adjacent bevel light spill), and **181 wearable `64×32` 3D armor layers** (median `9` colors, `15–20` ornate, low-noise `MCR 0.10–0.20`).
+
+## v3.9.0 (2026-12-16)
+- **Waves 6–8 Deep Studies Integrated:**
+  - `references/hsv-domains-and-3d-relief.md`: Empirical HSV ramp laws across **1,265 `research` textures** (Wood `V≤58% / 5°`, Foliage `V≥40% / 10.5°`, Stone/Ore `S≈28%` host + saturated veins, Food `S 71%→39.5%`), 72 pixel-grid `12×` masters, `3×3` modular grid rhythms (`2/4/8 px`), and 22 rotation-aware 3D JSON+UV models.
+  - `references/multiface-anim-mobs-craft.md`: Wave 8 quantitative verification across **400 Mob Box-UV skins** (median `19` colors, low `MCR 0.06–0.15` to prevent 3D motion shimmer), **295 `.mcmeta` animations** (median `8` frames, surgical `5.1%` pixel delta/frame, `43.4%` interpolated), and user-corrected `W8_03` calibration (modern 1.20+ `Create` / `Actually Additions Modern` JAPPA+ shading beats older 1.12-era `Modernity` flat/recolor textures; never equate raw low color count with better shading).
+
 ## v3.8.0 (2026-12-16)
 - **Approved `exp010` Showcase Set Added (`examples/` & `README.md`):** Added 4 newly user-approved original showcase assets with crisp upscaled & `3×3`/3D previews:
   - `froststeel_halberd.png` (`16×16` chromatic Hue-shifted weapon)
