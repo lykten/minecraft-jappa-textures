@@ -4,7 +4,13 @@ An AI agent skill + zero-dependency Python pixel-art toolkit for drawing authent
 
 ## Showcase Examples
 
-### Latest v3.8 Showcase (Weapons, Armor, Seamless `3×3` Bricks & 3D Asymmetric Machine)
+### Latest v3.11 Showcase (Multi-Face Machine w/ Glow Spill & Live 3D Animated Block)
+| Aetherial Kiln (`Top / Side / Front Off & On` + `1 px` Glow Spill) | Runic Prism Relay (8-Frame `.mcmeta` Animated 3D Block) |
+| :---: | :---: |
+| ![Aetherial Kiln 3D](examples/previews/aetherial_kiln_3d_preview.png) | ![Runic Prism Relay 3D GIF](examples/previews/runic_prism_relay_3d.gif) |
+| [`top`](examples/aetherial_kiln_top.png) · [`side`](examples/aetherial_kiln_side.png) · [`front`](examples/aetherial_kiln_front.png) · [`front_on`](examples/aetherial_kiln_front_on.png) | [`runic_prism_relay.png`](examples/runic_prism_relay.png) · [`.mcmeta`](examples/runic_prism_relay.png.mcmeta) |
+
+### v3.8 Showcase (Weapons, Armor, Seamless `3×3` Bricks & 3D Asymmetric Machine)
 | Froststeel Halberd (`16×16`) | Starlight Ward Chestplate (`16×16`) | Pastel Travertine Bricks (`3×3` Seamless) | Steam Extractor (3D JSON + `64×64` UV) |
 | :---: | :---: | :---: | :---: |
 | ![Froststeel Halberd](examples/previews/froststeel_halberd_preview.png) | ![Starlight Ward Chestplate](examples/previews/starlight_ward_chestplate_preview.png) | ![Pastel Travertine Bricks 3x3](examples/previews/pastel_travertine_bricks_preview.png) | ![Steam Extractor 3D](examples/previews/steam_extractor_3d_preview.png) |

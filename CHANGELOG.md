@@ -1,5 +1,11 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v3.11.0 (2026-12-16)
+- **Approved `exp011` Multi-Face & Animated Block Showcase (`examples/` & `README.md`):**
+  - `aetherial_kiln` (`v3` `Top/Side/Front/Front_On` + 3D preview): 100% shared palette, aligned Y-strata brass cap, evenly-stepped chromatic midtones (`V38%→98%` steel, `V56%→100%` brass), and `1 px` warm bezel glow spill.
+  - `runic_prism_relay` (`v2` `16×128` 8-frame `.png.mcmeta` + live 3D block `.gif`): exact 16×16 symmetry, jewel-cut cyan prism core, `5.5%` surgical pixel delta/frame.
+- **Midtone Depth Law (`references/hsv-domains-and-3d-relief.md`):** Recorded user calibration rule — never slam only the darkest shadow tone toward black/mud to add depth; instead lift/keep the shadow floor clean and evenly lower/enrich intermediate midtones along a smooth Hue-shifted V/S curve.
+
 ## v3.10.0 (2026-12-16)
 - **Wave 9 Deep Study Integrated (`references/multiface-anim-mobs-craft.md`):** Analyzed **109 complete `Top/Side/Front` multi-face sets** (70% median cross-face palette sharing + seamless Y-strata & corner cap wrap), **667 `Off ↔ On` emissive/active glow pairs** (17.2% median glow budget, `V85=89%`, `S=60%`, `1 px` adjacent bevel light spill), and **181 wearable `64×32` 3D armor layers** (median `9` colors, `15–20` ornate, low-noise `MCR 0.10–0.20`).
 

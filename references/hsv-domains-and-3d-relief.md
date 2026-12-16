@@ -7,6 +7,7 @@ Distilled from **700 fresh unseen `research` textures**, **72 pixel-grid `12×` 
   - Shadow: `S_med = 46%` (IQR `25–67%`), `V_med = 27%` (pastel blocks lift `V_floor` to `40–59%`!).
   - Highlight: `S_med = 19%` (IQR `4–40%`), `V_med = 89%` (`75–100%`).
 - **Hue-Shift Step Size:** `ΔH_step` median = **`8.5°` per luminance step** (IQR `5°–17°`):
+- **Midtone Depth Law (Anti-Muddy-Floor Rule — `exp011` User Calibration):** When a texture looks too pale or lacks depth, **NEVER just slam the single darkest shadow tone down toward black/mud** while leaving midtones pale! Instead, keep the shadow floor clean and chromatic (`V ≥ 36–55%` depending on material) and **pull the INTERMEDIATE midtones (`2, 3, 4`) evenly downward & richer in saturation** along a smooth `ΔV ≈ 10–12%` + `ΔH ≈ 6–8°` step curve.
   - Warm copper/bronze (`Let's Do silo_copper`, `c=7`): `H353° V27 → H000° → H006° → H017° → H026° → H038° V100`.
   - Cool cyan-steel (`BetterEnd thallasium_ingot`, `c=10`): `H201° S65 V37 → H188° → H174° → H147° S17 V98`.
   - Magic violet metal (`Malum soul_stained_steel_helmet`, `c=9`): `H256° S52 V29 → H276° → H291° → H328° S23 V100`.
