@@ -4,7 +4,13 @@ An AI agent skill + zero-dependency Python pixel-art toolkit for drawing authent
 
 ## Showcase Examples
 
-### Latest Gold Standard Showcase (v3.3 — 16×16 Items & 9-Cuboid 3D JSON Model + `32×32` `1.00×` UV)
+### Latest v3.8 Showcase (Weapons, Armor, Seamless `3×3` Bricks & 3D Asymmetric Machine)
+| Froststeel Halberd (`16×16`) | Starlight Ward Chestplate (`16×16`) | Pastel Travertine Bricks (`3×3` Seamless) | Steam Extractor (3D JSON + `64×64` UV) |
+| :---: | :---: | :---: | :---: |
+| ![Froststeel Halberd](examples/previews/froststeel_halberd_preview.png) | ![Starlight Ward Chestplate](examples/previews/starlight_ward_chestplate_preview.png) | ![Pastel Travertine Bricks 3x3](examples/previews/pastel_travertine_bricks_preview.png) | ![Steam Extractor 3D](examples/previews/steam_extractor_3d_preview.png) |
+| [`froststeel_halberd.png`](examples/froststeel_halberd.png) | [`starlight_ward_chestplate.png`](examples/starlight_ward_chestplate.png) | [`pastel_travertine_bricks.png`](examples/pastel_travertine_bricks.png) | [`steam_extractor.json`](examples/steam_extractor.json) · [`UV`](examples/steam_extractor_uv.png) |
+
+### v3.3 Gold Standard Showcase (`16×16` Items & 9-Cuboid 3D JSON Model + `32×32` `1.00×` UV)
 | Cryo Resonator Core (`16×16`) | Chronicle of Frost (`16×16` Book) | Aether Condenser (3D JSON + `32×32` UV) |
 | :---: | :---: | :---: |
 | ![Cryo Resonator Core](examples/previews/cryo_resonator_core_preview.png) | ![Chronicle of Frost](examples/previews/chronicle_of_frost_preview.png) | ![Aether Condenser 3D](examples/previews/aether_condenser_3d_preview.png) |

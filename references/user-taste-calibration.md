@@ -32,3 +32,12 @@ Direct visual calibration from the user rating **41 diverse dataset textures** (
   - Excessive dithering on small surfaces (`Q02 #07`);
   - Harsh doubled dark grid seams in `3×3` tiling & plain linear gradients inside 3D glass/energy chambers;
   - Flat single-color blocks (`Q01 #10`) and mechanical vanilla recolors (`Q01 #12`, `Q01 #14`).
+
+## 6. `exp010` Verified Shading & 3D Architectural Relief Laws (v3.8)
+- **Real Block Shading ≠ Templated Linear Gradients:** On seamless `3×3` brick blocks (`pastel_travertine_bricks`), every brick needs an individual value identity, broken light-wrapped top-left bevels, micro-chips/mineral veins, and 2-tone mortar (never identical copy-paste gradients).
+- **3D Machines Need Rhythmic Architectural Relief, Not Flat Walls or Random Noise:** Inspired by `Q03 #14 Ad Astra water_pump`, paint physical relief directly into UV faces using strict repeating geometry:
+  - Parallel machined cooling ribs (`2 px` rhythm) on steel pump tops flowing into front bevels.
+  - 3-step recessed bezels around gauges/screens (outer bevel → deep clean shadow recess → bright inner catch-light lip → luminous dial).
+  - 3D-shaded louver slats (`bright top edge + dark recessed groove`), never single flat lines.
+  - Modular bolted deck plates (`3–4 px` bays with corner bolts & recessed seams) on base plinths — never noisy 1-px zebra stripes.
+- **Pure Material Harmony & Lifted Shadows:** Keep distinct material volumes cohesive (avoid awkward cross-material stripes/caps that break silhouette readability, e.g. blue steel straps chopping up a pastel brass boiler) and keep deep recesses luminous & Hue-shifted (`#334570` cobalt-indigo for steel, `#9E4F32` warm terracotta for brass — zero muddy charcoal/brown).

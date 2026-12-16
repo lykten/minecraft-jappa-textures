@@ -1,5 +1,13 @@
 # Changelog — `minecraft-jappa-textures`
 
+## v3.8.0 (2026-12-16)
+- **Approved `exp010` Showcase Set Added (`examples/` & `README.md`):** Added 4 newly user-approved original showcase assets with crisp upscaled & `3×3`/3D previews:
+  - `froststeel_halberd.png` (`16×16` chromatic Hue-shifted weapon)
+  - `starlight_ward_chestplate.png` (`16×16` sculpted ornate armor)
+  - `pastel_travertine_bricks.png` (`16×16` seamless `3×3` stone masonry with per-brick value variation, broken bevels, veins & 2-tone mortar)
+  - `steam_extractor` (`v5` 6-cuboid asymmetric 3D JSON model + `64×64` `1.00×` UV + isometric render)
+- **3D Architectural Relief & Pure Material Harmony (`references/user-taste-calibration.md`):** Documented the `exp010` v2–v5 verified lessons: machined `2 px` cooling ribs, 3-step recessed bezels, 3D-shaded louver slats, modular bolted deck plates, lifted Hue-shifted recesses (`#334570` / `#9E4F32`), and avoiding clashing cross-material straps on cohesive brass/steel volumes.
+
 ## v3.7.0 (2026-12-16)
 - **Q03 Calibration Integrated (41 User-Rated Textures Total in `references/user-taste-calibration.md`):** Completed the 13-category 10/10 North Star benchmark — adding `Ad Astra water_pump` (asymmetric 5-cuboid 3D JSON + `64×64` UV model benchmark), `Thaum Pack paving_stone_barrier` (`3×3` CTM multiblock benchmark), `AE2 nether_quartz_axe` (weapons/tools), `Malum malignant_stronghold_chestplate`, `Create netherite_diving_helmet`, `Alex's Mobs roadrunner_boots`, and `Ars Nouveau ring_of_lesser_discount`.
 
